@@ -1,0 +1,465 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-user-profile-complaint-index {
+  width: 692px;
+  height: 274px;
+  border: 1px solid #1064a7;
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 46% 53%, rgba(0, 155, 233, 0.44) 0, rgba(0, 155, 233, 0.18) 22%, rgba(0, 155, 233, 0) 42%),
+    linear-gradient(90deg, rgba(0, 50, 82, 0.94) 0%, rgba(0, 91, 139, 0.94) 51%, rgba(0, 61, 97, 0.94) 100%);
+
+  .co-info-card-frame {
+    display: none;
+  }
+
+  &-body.co-info-card-body {
+    position: relative;
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    color: #fff;
+  }
+
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    height: 48px;
+    padding: 0 16px;
+    border-bottom: 1px solid rgba(12, 154, 255, 0.15);
+    border-radius: 8px 8px 0 0;
+  }
+
+  &-title.ui-text {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &-title-stars {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &-title-star {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 16px;
+      height: 16px;
+      object-fit: cover;
+    }
+  }
+
+  &-date-range {
+    box-sizing: border-box;
+    width: 170px;
+    height: 32px;
+    border-radius: 8px;
+    background: #0b588e;
+  }
+
+  &-content {
+    position: relative;
+    height: 226px;
+    overflow: hidden;
+  }
+
+  &-empty.co-my-empty {
+    width: 100%;
+    height: 226px;
+  }
+
+  &-factors {
+    position: absolute;
+    top: 25px;
+    left: 19px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 160px;
+  }
+
+  &-factor.co-factor-level {
+    display: flex;
+  }
+
+  &-main {
+    position: absolute;
+    top: 22px;
+    left: 186px;
+    width: 228px;
+    height: 188px;
+  }
+
+  &-main-visual {
+    position: relative;
+    width: 228px;
+    height: 188px;
+  }
+
+  &-main-visual-image {
+    width: 228px;
+    height: 188px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 228px;
+      height: 188px;
+      object-fit: contain;
+    }
+  }
+
+  &-main-base {
+    position: absolute;
+    top: 53px;
+    left: 0;
+    width: 228px;
+    height: 135px;
+    line-height: 0;
+  }
+
+  &-main-ring,
+  &-main-head,
+  &-main-glow {
+    position: absolute;
+    line-height: 0;
+  }
+
+  &-main-ring-front {
+    top: 57px;
+    left: 48px;
+    width: 143px;
+    height: 57px;
+    transform: rotate(10.11deg);
+    transform-origin: center;
+  }
+
+  &-main-ring-back {
+    top: 90px;
+    left: 42px;
+    width: 143px;
+    height: 71px;
+    transform: rotate(-16.85deg);
+    transform-origin: center;
+  }
+
+  &-main-head {
+    top: 0;
+    left: 73px;
+    width: 82px;
+    height: 118px;
+  }
+
+  &-main-head-glow {
+    opacity: 0.75;
+  }
+
+  &-main-glow {
+    top: 35px;
+    left: -32px;
+    width: 292px;
+    height: 30px;
+    animation: se-user-profile-complaint-index-main-glow-roll 2s ease-in-out infinite alternate;
+    mask-repeat: no-repeat;
+    mask-position: 32px 1px;
+    mask-size: 227px 28px;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: 32px 1px;
+    -webkit-mask-size: 227px 28px;
+  }
+
+  &-main-base,
+  &-main-ring,
+  &-main-head,
+  &-main-glow {
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-word-cloud {
+    position: absolute;
+    top: 27px;
+    left: 444px;
+    width: 218px;
+    height: 177px;
+  }
+
+  &-keyword.ui-text {
+    position: absolute;
+    font-family: 'Alibaba PuHuiTi 3.0', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    color: #4ddaff;
+    white-space: nowrap;
+    opacity: 0;
+    animation: se-user-profile-complaint-index-keyword-enter 0.72s cubic-bezier(0.2, 0.82, 0.22, 1) forwards;
+  }
+
+  &-keyword-large {
+    top: 47px;
+    left: 28px;
+    font-size: 38px;
+    font-weight: 500;
+    color: #4090ff;
+  }
+
+  &-keyword-medium {
+    font-size: 20px;
+  }
+
+  &-keyword-small {
+    font-size: 13px;
+  }
+
+  &-keyword-vertical {
+    top: 15px;
+    left: 0;
+    font-size: 16px;
+    color: #8a7fee;
+    writing-mode: vertical-rl;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical;
+  }
+
+  &-keyword-verticalRight {
+    top: 52px;
+    right: 0;
+    font-size: 16px;
+    color: #00bfbf;
+    writing-mode: vertical-rl;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical-right;
+  }
+
+  &-keyword-tinyVertical {
+    top: 134px;
+    left: 63px;
+    font-size: 10px;
+    color: #7878ff;
+    writing-mode: vertical-rl;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical-right;
+  }
+
+  &-keyword-orange {
+    color: #f6b55a;
+  }
+
+  &-keyword-stopWater {
+    top: 0;
+    left: 33px;
+    writing-mode: vertical-rl;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical-right;
+  }
+
+  &-keyword-visitDissatisfied {
+    top: 18px;
+    left: 82px;
+    color: #4ddaff;
+  }
+
+  &-keyword-arrears {
+    top: 96px;
+    left: 27px;
+    color: #1fb9ff;
+  }
+
+  &-keyword-serviceAttitude {
+    top: 104px;
+    left: 97px;
+    color: #8a7fee;
+  }
+
+  &-keyword-pressure {
+    top: 134px;
+    left: 0;
+    color: #a4ee7f;
+  }
+
+  &-keyword-enterpriseUser {
+    top: 134px;
+    left: 88px;
+    color: #1dd27b;
+  }
+
+  &-keyword-date {
+    animation-delay: 0.04s;
+  }
+
+  &-keyword-stopWater {
+    animation-delay: 0.1s;
+  }
+
+  &-keyword-waterFeeDispute {
+    animation-delay: 0.16s;
+  }
+
+  &-keyword-visitDissatisfied {
+    animation-delay: 0.22s;
+  }
+
+  &-keyword-arrears {
+    animation-delay: 0.28s;
+  }
+
+  &-keyword-serviceAttitude {
+    animation-delay: 0.34s;
+  }
+
+  &-keyword-pressure {
+    animation-delay: 0.4s;
+  }
+
+  &-keyword-groupLabel {
+    animation-delay: 0.46s;
+  }
+
+  &-keyword-enterpriseUser {
+    animation-delay: 0.52s;
+  }
+
+  &-keyword-frequentComplaints {
+    animation-delay: 0.58s;
+  }
+
+  &-word-cloud &-keyword-large.ui-text {
+    color: #4090ff;
+  }
+
+  &-word-cloud &-keyword-vertical.ui-text {
+    color: #8a7fee;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical;
+  }
+
+  &-word-cloud &-keyword-verticalRight.ui-text {
+    color: #00bfbf;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical-right;
+  }
+
+  &-word-cloud &-keyword-tinyVertical.ui-text {
+    color: #7878ff;
+    animation-name: se-user-profile-complaint-index-keyword-enter-vertical-right;
+  }
+
+  &-word-cloud &-keyword-stopWater.ui-text {
+    color: #f6b55a;
+    animation-delay: 0.1s;
+  }
+
+  &-word-cloud &-keyword-waterFeeDispute.ui-text {
+    top: 47px;
+    left: 28px;
+    color: #4090ff;
+    animation-delay: 0.16s;
+  }
+
+  &-word-cloud &-keyword-visitDissatisfied.ui-text {
+    color: #4ddaff;
+    animation-delay: 0.22s;
+  }
+
+  &-word-cloud &-keyword-arrears.ui-text {
+    color: #1fb9ff;
+    animation-delay: 0.28s;
+  }
+
+  &-word-cloud &-keyword-serviceAttitude.ui-text {
+    color: #8a7fee;
+    animation-delay: 0.34s;
+  }
+
+  &-word-cloud &-keyword-pressure.ui-text {
+    color: #a4ee7f;
+    animation-delay: 0.4s;
+  }
+
+  &-word-cloud &-keyword-groupLabel.ui-text {
+    color: #7878ff;
+    animation-delay: 0.46s;
+  }
+
+  &-word-cloud &-keyword-enterpriseUser.ui-text {
+    color: #1dd27b;
+    animation-delay: 0.52s;
+  }
+
+  &-word-cloud &-keyword-frequentComplaints.ui-text {
+    color: #00bfbf;
+    animation-delay: 0.58s;
+  }
+
+  &-word-cloud &-keyword-date.ui-text {
+    color: #8a7fee;
+    animation-delay: 0.04s;
+  }
+}
+
+@keyframes se-user-profile-complaint-index-main-glow-roll {
+  from {
+    transform: translateY(-25px);
+  }
+
+  to {
+    transform: translateY(45px);
+  }
+}
+
+@keyframes se-user-profile-complaint-index-keyword-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.86);
+    filter: blur(2px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes se-user-profile-complaint-index-keyword-enter-vertical {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.86);
+    filter: blur(2px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes se-user-profile-complaint-index-keyword-enter-vertical-right {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.86);
+    filter: blur(2px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}

@@ -1,0 +1,157 @@
+@import '../styles/fonts.less';
+
+.co-tong-huan-info {
+  display: flex;
+  width: 100%;
+
+  &-column {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  &-row {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  &-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+
+  &-item-value {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &-item-red {
+    .co-tong-huan-info-value.ui-text {
+      background-image: linear-gradient(0deg, #ff4d4d 0.29%, #ffffff 100%);
+    }
+
+    .co-tong-huan-info-unit.ui-text {
+      background-image: linear-gradient(0deg, #ff4d4d 0.29%, #ffffff 100%);
+    }
+  }
+
+  &-item-green {
+    .co-tong-huan-info-value.ui-text {
+      background-image: linear-gradient(-0.35deg, #0de66e 0.67%, #ffffff 82.08%);
+    }
+
+    .co-tong-huan-info-unit.ui-text {
+      background-image: linear-gradient(-0.59deg, #0de66e 0.67%, #ffffff 82.08%);
+    }
+  }
+
+  &-label-side {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+
+  &-dot {
+    flex-shrink: 0;
+    width: 10px;
+    height: 10px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-label.ui-text {
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    letter-spacing: 0.2188px;
+    color: #fff;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  &-divider {
+    flex: 1;
+    min-width: 24px;
+    height: 1px;
+    margin: 0 8px;
+    line-height: 0;
+    align-self: center;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-value-side {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &-trend {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-value-wrap {
+    display: flex;
+    flex-shrink: 0;
+    align-items: baseline;
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  &-value.ui-text {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.1875px;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-transform: uppercase;
+  }
+
+  &-unit.ui-text {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'ShiShangZhongHeiJianTi', 'PingFang SC',
+      'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    letter-spacing: 0.6px;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-transform: uppercase;
+  }
+}

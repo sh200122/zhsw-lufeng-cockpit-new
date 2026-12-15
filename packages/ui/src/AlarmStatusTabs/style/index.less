@@ -1,0 +1,39 @@
+.ui-alarm-status-tabs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  &-item {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 66px;
+    height: 25px;
+    padding: 4px 12px;
+    border: 1px solid rgba(0, 166, 255, 0.45);
+    border-radius: 20px;
+    background: rgba(0, 43, 74, 0.86);
+    box-shadow: inset 0 0 10px rgba(19, 166, 245, 0.08);
+    cursor: pointer;
+    outline: none;
+    user-select: none;
+
+    &:focus-visible {
+      box-shadow: 0 0 0 2px rgba(79, 212, 255, 0.65);
+    }
+  }
+
+  &-item-active {
+    border-color: #00a6ff;
+    box-shadow: inset 0 0 13.5px #13a6f5;
+  }
+
+  &-text {
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 17px;
+    color: #fff;
+    white-space: nowrap;
+  }
+}

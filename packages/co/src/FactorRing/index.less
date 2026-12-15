@@ -1,0 +1,164 @@
+@import '../styles/fonts.less';
+
+.co-factor-ring {
+  display: inline-flex;
+  gap: 8px;
+
+  &-align-center {
+    align-items: center;
+  }
+
+  &-align-start {
+    align-items: flex-start;
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  &-value-row {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  &-value {
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 20px;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+  }
+
+  &-unit.ui-text {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    letter-spacing: 6px;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-label.ui-text {
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0.4375px;
+    white-space: nowrap;
+  }
+
+  &-blue {
+    .co-factor-ring-value {
+      background-image: linear-gradient(1.126deg, #099ffa 1.46%, #ffffff 79.45%);
+    }
+
+    .co-factor-ring-unit.ui-text {
+      background-image: linear-gradient(1.632deg, #099ffa 1.46%, #ffffff 79.45%);
+    }
+
+    .co-factor-ring-label.ui-text {
+      color: #fff;
+    }
+  }
+
+  &-orange {
+    .co-factor-ring-value {
+      background-image: linear-gradient(0deg, #f38600 0.29%, #f3f2f7 100%);
+    }
+
+    .co-factor-ring-unit.ui-text {
+      background-image: linear-gradient(0deg, #f38600 0.29%, #f3f2f7 100%);
+    }
+
+    .co-factor-ring-label.ui-text {
+      color: #f3f2f7;
+    }
+  }
+
+  &-red {
+    .co-factor-ring-value {
+      background-image: linear-gradient(0deg, #ff4d4d 0.29%, #ffffff 100%);
+    }
+
+    .co-factor-ring-unit.ui-text {
+      background-image: linear-gradient(0deg, #ff4d4d 0.29%, #ffffff 100%);
+    }
+
+    .co-factor-ring-label.ui-text {
+      color: #fff;
+    }
+  }
+
+  &-gray {
+    .co-factor-ring-value {
+      background-image: linear-gradient(0deg, #8c9599 0.29%, #ffffff 100%);
+    }
+
+    .co-factor-ring-unit.ui-text {
+      background-image: linear-gradient(0deg, #8c9599 0.29%, #ffffff 100%);
+    }
+
+    .co-factor-ring-label.ui-text {
+      color: #fff;
+    }
+  }
+
+  &-ring {
+    position: relative;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+  }
+
+  &-ring-frame {
+    width: 38px;
+    height: 38px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-icon-wrap {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+
+  &-icon {
+    display: block;
+  }
+}

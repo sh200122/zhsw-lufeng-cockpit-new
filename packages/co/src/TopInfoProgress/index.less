@@ -1,0 +1,168 @@
+@import '../styles/fonts.less';
+
+.co-top-info-progress {
+  position: relative;
+  box-sizing: border-box;
+  width: 400px;
+  height: 40px;
+
+  &-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 20px;
+  }
+
+  &-left {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+  }
+
+  &-rank {
+    position: relative;
+    width: 18.208px;
+    height: 18.208px;
+    flex-shrink: 0;
+  }
+
+  &-rank-badge {
+    position: absolute;
+    inset: 0;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-rank-text.ui-text {
+    position: absolute;
+    left: 50%;
+    top: 3px;
+    transform: translateX(-50%);
+    padding: 0;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 12px;
+    color: #115991;
+    white-space: nowrap;
+  }
+
+  &-label.ui-text {
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: -0.2188px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-count {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  &-count-value.ui-text,
+  &-count-unit.ui-text {
+    padding: 0;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-count-value.ui-text {
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 18px;
+  }
+
+  &-count-unit.ui-text {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 18px;
+  }
+
+  &-gold {
+    .co-top-info-progress-count-value.ui-text,
+    .co-top-info-progress-count-unit.ui-text {
+      background-image: linear-gradient(0deg, #f6b428 0.21%, #ffffff 84.86%);
+    }
+  }
+
+  &-blue {
+    .co-top-info-progress-count-value.ui-text,
+    .co-top-info-progress-count-unit.ui-text {
+      background-image: linear-gradient(180deg, #608cb4 0%, #97c4ee 100%);
+    }
+  }
+
+  &-orange {
+    .co-top-info-progress-count-value.ui-text,
+    .co-top-info-progress-count-unit.ui-text {
+      background-image: linear-gradient(180deg, #eaad78 0%, #b7763f 100%);
+    }
+  }
+
+  &-progress {
+    position: absolute;
+    left: 0;
+    top: 29px;
+    width: 100%;
+    height: 15px;
+  }
+
+  &-track,
+  &-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 5px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-track {
+    width: 100%;
+  }
+
+  &-fill {
+    overflow: hidden;
+  }
+
+  &-marker {
+    position: absolute;
+    top: -5px;
+    width: 15px;
+    height: 15px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+}

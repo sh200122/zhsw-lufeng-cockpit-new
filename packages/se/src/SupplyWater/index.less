@@ -1,0 +1,150 @@
+.se-supply-water {
+  &-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 8px;
+  }
+
+  &-line-statistics {
+    margin-top: 16px;
+    margin-bottom: 16px;
+
+    .co-line-statistics-line {
+      line-height: 0;
+
+      .ui-image-img {
+        display: block;
+        width: 42px;
+        height: 6px;
+      }
+
+      &:first-child .ui-image-img {
+        transform: scaleX(-1);
+      }
+    }
+  }
+
+  &-main {
+    position: relative;
+    width: 100%;
+    height: 122px;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &-side {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-shrink: 0;
+  }
+
+  &-side-left {
+    width: 190px;
+    align-items: flex-start;
+  }
+
+  &-side-right {
+    width: 213px;
+    align-items: flex-start;
+  }
+
+  &-factor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &-factor-left {
+    padding-left: 50px;
+  }
+
+  &-factor-line {
+    flex-shrink: 0;
+    line-height: 0;
+    align-self: center;
+
+    .ui-image-img {
+      display: block;
+      width: 42px;
+      height: 6px;
+    }
+  }
+
+  &-factor-line-flip {
+    .ui-image-img {
+      transform: scaleX(-1);
+    }
+  }
+
+  &-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 1;
+    width: 135px;
+    height: 100px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  &-plant-glow {
+    position: absolute;
+    left: 0;
+    top: 15px;
+    width: 135px;
+    height: 82px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-plant-base {
+    position: absolute;
+    left: 26px;
+    top: 54px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 77px;
+      height: 41px;
+    }
+  }
+
+  &-plant {
+    position: absolute;
+    left: 17px;
+    top: 5px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 101px;
+      height: 71px;
+      object-fit: cover;
+    }
+  }
+
+  &-pump-station {
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+  .co-factor{
+    &:first-child {
+      width: 96px;
+    }
+  }
+}

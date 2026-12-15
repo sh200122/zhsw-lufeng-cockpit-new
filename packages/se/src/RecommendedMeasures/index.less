@@ -1,0 +1,56 @@
+.se-recommended-measures {
+  &-body {
+    display: flex;
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  &-list {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  &-item {
+    position: relative;
+    width: 667px;
+    max-width: 100%;
+    min-height: 35px;
+    padding: 6px 0 5px 12px;
+    overflow: visible;
+    background: transparent;
+
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      width: 667px;
+      height: 35px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #02518a 0%, rgba(2, 81, 138, 0) 100%);
+      content: '';
+      pointer-events: none;
+    }
+
+    .co-suggestion-info-inner {
+      position: relative;
+      z-index: 1;
+      width: auto;
+    }
+
+    .co-suggestion-info-text,
+    .co-suggestion-info-text.ui-text {
+      flex: none;
+      white-space: nowrap;
+      word-break: keep-all;
+    }
+
+    &.co-suggestion-info-block {
+      width: 999px;
+    }
+  }
+}

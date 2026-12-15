@@ -1,0 +1,101 @@
+@import '../styles/fonts.less';
+
+.co-factor-leakage {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+
+  &-visual {
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  &-visual-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-mode: alpha;
+    mask-mode: alpha;
+  }
+
+  &-icon-center {
+    position: absolute;
+    left: 50%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateX(-50%);
+    line-height: 0;
+    pointer-events: none;
+  }
+
+  &-icon {
+    display: block;
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+  }
+
+  &-label.ui-text {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-value {
+    display: flex;
+    align-items: flex-end;
+    white-space: nowrap;
+  }
+
+  &-value-num {
+    display: inline-flex;
+    align-items: flex-end;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      color: transparent;
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      vertical-align: bottom;
+    }
+  }
+
+  &-unit.ui-text {
+    align-self: flex-end;
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-weight: 400;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+}

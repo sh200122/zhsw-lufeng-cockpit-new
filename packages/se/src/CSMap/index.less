@@ -1,0 +1,68 @@
+.se-cs-map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(
+    circle at 50% 40%,
+    rgba(13, 253, 241, 0.08) 0%,
+    transparent 55%
+  );
+
+  .cs-map-wrap,
+  .cesium-widget,
+  .cesium-widget canvas {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  &__overlay-content {
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  &__layer-toggle {
+    pointer-events: auto;
+  }
+
+  // 流量/水质等监测点气泡 — 深色底上文字改白
+  .cesium-popup,
+  .cesium-popup .ant-spin-container {
+    color: #fff !important;
+  }
+
+  .cesium-popup-content {
+    color: #fff !important;
+  }
+
+  .cesium-popup-content-item {
+    color: #fff !important;
+
+    &-label {
+      color: #fff !important;
+    }
+
+    &-value {
+      color: #fff !important;
+
+      &[style*='245,13,13'],
+      &[style*='245, 13, 13'] {
+        color: #ff4a4a !important;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+.se-cs-map-point-name-overlay {
+  transform: translateX(0) translateY(-65px);
+  pointer-events: none;
+}

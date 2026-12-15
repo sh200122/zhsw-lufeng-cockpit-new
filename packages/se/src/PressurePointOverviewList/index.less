@@ -1,0 +1,47 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-pressure-point-overview-list {
+  box-sizing: border-box;
+  width: 400px;
+  flex-shrink: 0;
+  overflow: hidden;
+
+  .co-container-header {
+    height: 36px;
+  }
+
+  &-body {
+    width: 100%;
+    padding-top: 16px;
+    box-sizing: border-box;
+  }
+
+  &-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 400px;
+    height: 548px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &-card {
+    width: 400px;
+    height: 134px;
+    flex-shrink: 0;
+    cursor: pointer;
+    border: 1px solid rgba(16, 142, 249, 0.2);
+    background: linear-gradient(
+      180deg,
+      rgba(43, 139, 255, 0) 0%,
+      rgba(43, 139, 255, 0.3) 100%
+    );
+  }
+}

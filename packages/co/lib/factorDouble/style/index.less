@@ -1,0 +1,65 @@
+.co-factor-double {
+  display: flex;
+  align-items: center;
+
+  &-left {
+    margin-right: 15px;
+    position: relative;
+    text-align: center;
+    width: 60px;
+
+    &-bg {
+      position: absolute;
+      bottom: -8px;
+      left: 0px;
+      right: 0px;
+      width: 100%;
+      transform: rotateX(50deg) rotateY(0deg);
+    }
+
+
+    &-icon {
+      animation: float 3s ease-in-out infinite;
+
+      @keyframes float {
+
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+    }
+
+
+  }
+
+  &-right {
+
+    &-bottom {
+      display: flex;
+      align-items: center;
+
+
+    }
+  }
+
+  &.red {
+    filter: hue-rotate(145deg);
+  }
+
+  &.green {
+    filter: hue-rotate(300deg);
+  }
+
+  &.yellow {
+    filter: hue-rotate(210deg) saturate(150%)
+  }
+
+  &.orange {
+    filter: hue-rotate(180deg);
+  }
+}

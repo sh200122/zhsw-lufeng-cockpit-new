@@ -1,0 +1,112 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-customer-order-overview {
+  box-sizing: border-box;
+  width: 403px;
+  min-height: 521px;
+  padding: 0 2px 0 3px;
+  position: relative;
+
+  &-title {
+    margin: 0 0 18px;
+  }
+
+  &-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 400px;
+  }
+
+  &-container.co-container {
+    width: 400px;
+  }
+
+  &-body {
+    box-sizing: border-box;
+    width: 400px;
+  }
+
+  &-handling-body {
+    height: 179px;
+    padding: 8px 0 0 10px;
+  }
+
+  &-metric-table.ui-gd-table {
+    width: 381px;
+
+    .ant-table {
+      table-layout: fixed;
+    }
+
+    .ant-table-thead > tr > th {
+      height: 34px;
+      padding: 8px 0 !important;
+      line-height: 19px;
+    }
+
+    .ant-table-tbody > tr > td {
+      height: 45px;
+      padding: 0 !important;
+      line-height: 22px;
+    }
+
+    .ant-table-tbody > tr > td.ui-gd-table-label-cell {
+      padding-left: 12px !important;
+    }
+
+    .ui-gd-table-cell-block {
+      width: 140px;
+      height: 45px;
+      min-height: 45px;
+      margin-inline: 0;
+      padding: 0;
+    }
+  }
+
+  &-table-empty.co-my-empty {
+    width: 381px;
+    height: 160px;
+  }
+
+  &-trend-body {
+    height: 206px;
+    padding: 16px 0 0;
+  }
+
+  &-trend-chart.co-3d-bar-chart {
+    width: 400px;
+    height: 190px;
+    min-height: 190px;
+
+    .co-3d-bar-chart-header {
+      align-items: center;
+      min-height: 20px;
+      margin-bottom: 8px;
+    }
+
+    .co-3d-bar-chart-y-axis-name {
+      min-width: 20px;
+      color: #fff;
+      letter-spacing: 0;
+    }
+
+    .co-3d-bar-chart-header-right {
+      gap: 0;
+      padding-right: 20px;
+    }
+
+    .co-3d-bar-chart-legend {
+      gap: 16px;
+    }
+
+    .co-3d-bar-chart-legend-text {
+      letter-spacing: 0;
+    }
+  }
+
+  &-chart-empty.co-my-empty {
+    width: 400px;
+    height: 190px;
+  }
+}

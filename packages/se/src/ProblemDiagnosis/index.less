@@ -1,0 +1,43 @@
+.se-problem-diagnosis {
+  &-body {
+    display: flex;
+    align-items: stretch;
+    padding: 16px;
+  }
+
+  &-list {
+    display: flex;
+    flex: 1;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  &-item {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &-text {
+    margin: 0;
+    font: inherit;
+    color: inherit;
+
+    &-line {
+      margin: 0;
+      font: inherit;
+      line-height: 34px;
+      color: inherit;
+      white-space: pre-wrap;
+    }
+  }
+
+  &-emphasis {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 34px;
+    color: #fff;
+  }
+}

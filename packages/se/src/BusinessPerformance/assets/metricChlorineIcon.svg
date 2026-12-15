@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 47.0588 47.0588" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<g id="Vector" filter="url(#filter0_dd_2509_7470)">
+<path d="M19.2156 14.4895L19.4413 13.2676C19.5291 12.8027 19.9178 12.4707 20.3692 12.4707H30.6012C31.1404 12.4707 31.5918 12.9356 31.5918 13.52V36.4707H28.921V27.6384C28.921 27.0673 28.4821 26.5891 27.9304 26.5891H22.225C21.7736 26.5891 21.3849 26.9212 21.2971 27.386L21.0714 28.6079C20.9836 29.0728 20.5949 29.4048 20.1435 29.4048H12.5322C12.0056 29.4048 11.5918 28.9533 11.5918 28.4087V16.2825C11.5918 15.7247 12.0181 15.2864 12.5322 15.2864H18.2752C18.7391 15.2864 19.1278 14.9544 19.2156 14.4895Z" fill="url(#paint0_linear_2509_7470)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_dd_2509_7470" x="2.14418" y="3.02308" width="38.8952" height="42.8952" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.3619"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.48892 0 0 0 0 0.807019 0 0 0 0 1 0 0 0 0.5 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2509_7470"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="4.72381"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.3 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_2509_7470" result="effect2_dropShadow_2509_7470"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_2509_7470" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_2509_7470" x1="21.5918" y1="36.4707" x2="21.5918" y2="12.4707" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0099FF"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>

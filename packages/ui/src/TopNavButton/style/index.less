@@ -1,0 +1,28 @@
+.ui-top-nav-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background-image: url('../assets/top.svg');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  cursor: pointer;
+  user-select: none;
+
+  &-active {
+    background-image: url('../assets/topActive.svg');
+  }
+
+  &-text {
+    position: relative;
+    z-index: 1;
+    font-family: ShiShangZhongHeiJianTi, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 18px;
+    line-height: 18.2px;
+    color: #fff;
+    text-shadow: 0 1.3px 2.6px rgba(0, 0, 0, 0.5);
+    white-space: nowrap;
+  }
+}

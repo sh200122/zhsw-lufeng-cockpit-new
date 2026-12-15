@@ -1,0 +1,231 @@
+.se-pressure-anomaly-analysis {
+  align-self: flex-start;
+  width: 437px;
+  height: 430px;
+
+  &-container.co-container {
+    width: 400px;
+    margin-left: 0;
+
+    .co-container-body {
+      display: flex;
+      flex-direction: column;
+      width: 400px;
+      padding-top: 17px;
+      box-sizing: border-box;
+    }
+  }
+
+  &-tabs.ui-tabs {
+    width: 154px;
+    height: 28px;
+    margin-left: 0;
+
+    .ui-tabs-item {
+      height: 28px;
+      padding: 0 8px;
+    }
+  }
+
+  &-filter-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 400px;
+  }
+
+  &-top-title.co-top-title {
+    width: 268px;
+    height: 34px;
+    margin-top: 12px;
+    margin-left: 70px;
+  }
+
+  &-range-picker.ant-picker {
+    width: 238px;
+    height: 32px;
+    margin-top: 0;
+    margin-left: 0;
+    padding: 0 12px;
+    border: 1px solid #2372dc;
+    border-radius: 4px;
+    background: rgba(16, 43, 72, 0.5);
+    box-shadow: inset 0 0 8px rgba(91, 173, 255, 0.8);
+
+    .ant-picker-input > input {
+      font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 14px;
+      line-height: 14px;
+      color: #fff;
+      text-align: center;
+
+      &::placeholder {
+        color: rgba(255, 255, 255, 0.5);
+      }
+    }
+
+    .ant-picker-range-separator,
+    .ant-picker-suffix,
+    .ant-picker-separator {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .ant-picker-suffix {
+      margin-inline-start: 8px;
+    }
+
+    .ant-picker-clear,
+    .ant-picker-active-bar {
+      display: none;
+    }
+  }
+
+  &-progress-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 408px;
+    height: 142.67px;
+    margin-top: 12px;
+    margin-left: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &-progress-item.co-top-info-progress {
+    width: 408px;
+    flex-shrink: 0;
+  }
+
+  &-search.ui-input {
+    margin-top: 12px;
+    margin-left: 0;
+  }
+
+  &-card-list {
+    width: 400px;
+    height: 103px;
+    margin-top: 12px;
+    margin-left: 0;
+
+    &-loopable {
+      overflow-y: auto;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  &-card-list-inner {
+    width: 400px;
+  }
+
+  &-point-card.co-point-info-card {
+    margin-left: 0;
+  }
+
+  &-point-card.co-point-info-card + &-point-card.co-point-info-card {
+    margin-top: 12px;
+  }
+
+  &-empty {
+    width: 400px;
+    margin-left: 0;
+  }
+
+  &-rank-empty {
+    &.co-my-empty {
+      margin-top: 12px;
+      max-height: calc(40px * 2 + 12px);
+      height: calc(40px * 2 + 12px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .co-my-empty-imgIcon {
+      flex-shrink: 0;
+      width: auto;
+      height: 40px;
+      max-height: 40px;
+      margin-bottom: 0;
+      object-fit: contain;
+    }
+
+    .co-my-empty-text {
+      flex-shrink: 0;
+      width: 100%;
+      padding-left: 0;
+      font-size: 12px;
+      line-height: 16px;
+      text-align: center;
+    }
+  }
+
+  &-card-empty {
+    margin-top: 12px;
+    height: 103px;
+    padding-top: 18px;
+  }
+
+  &-range-popup.ant-picker-dropdown {
+    .ant-picker-panel-container {
+      border: 1px solid #2372dc;
+      border-radius: 4px;
+      background: rgba(10, 30, 52, 0.96);
+      box-shadow:
+        inset 0 0 8px rgba(91, 173, 255, 0.35),
+        0 4px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .ant-picker-panel {
+      border: none;
+      background: transparent;
+    }
+
+    .ant-picker-header,
+    .ant-picker-footer {
+      border-color: rgba(35, 114, 220, 0.35);
+    }
+
+    .ant-picker-header button,
+    .ant-picker-content th,
+    .ant-picker-weekday,
+    .ant-picker-cell-inner,
+    .ant-picker-year-btn,
+    .ant-picker-month-btn,
+    .ant-picker-decade-btn {
+      color: #fff !important;
+    }
+
+    .ant-picker-cell-in-view .ant-picker-cell-inner {
+      color: #fff !important;
+    }
+
+    .ant-picker-cell-selected .ant-picker-cell-inner,
+    .ant-picker-cell-in-view.ant-picker-cell-selected .ant-picker-cell-inner,
+    .ant-picker-cell-range-start .ant-picker-cell-inner,
+    .ant-picker-cell-range-end .ant-picker-cell-inner {
+      background: rgba(0, 114, 255, 0.35) !important;
+    }
+
+    .ant-picker-cell-in-range::before {
+      background: rgba(0, 114, 255, 0.18) !important;
+    }
+
+    .ant-picker-cell-disabled .ant-picker-cell-inner {
+      color: rgba(255, 255, 255, 0.25) !important;
+      background: transparent !important;
+    }
+  }
+}

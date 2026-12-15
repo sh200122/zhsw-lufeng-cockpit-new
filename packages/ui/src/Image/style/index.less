@@ -1,0 +1,25 @@
+.ui-image {
+  position: relative;
+  display: inline-block;
+
+  &-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+  }
+
+  &-img-hidden {
+    visibility: hidden;
+  }
+
+  &-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(0, 0, 0, 0.45);
+    background: rgba(0, 0, 0, 0.04);
+  }
+}

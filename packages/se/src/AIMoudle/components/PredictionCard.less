@@ -1,0 +1,91 @@
+.se-ai-moudle-prediction-card {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  cursor: default;
+  background: rgba(11, 18, 32, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+
+  &-active {
+    background: rgba(27, 57, 94, 0.3);
+    border-color: #57adf6;
+  }
+
+  &[role='button'] {
+    cursor: pointer;
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+
+  &-title-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &-title-left {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    min-width: 0;
+  }
+
+  &-level {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 22px;
+    padding: 0 4px;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    color: #fff;
+    background: rgba(26, 29, 33, 0.9);
+    border: 1px solid;
+    border-radius: 6px;
+  }
+
+  &-title {
+    overflow: hidden;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 20px;
+    color: #fff;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &-status {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    height: 22px;
+    padding: 0 8px;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    line-height: 17px;
+    color: #fff;
+    background: #ff4d4d;
+    border-radius: 16px;
+  }
+
+  &-meta {
+    margin: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    line-height: 17px;
+    color: rgba(255, 255, 255, 0.8);
+  }
+}

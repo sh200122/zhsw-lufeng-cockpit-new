@@ -1,0 +1,71 @@
+{
+  "name": "@vtx/se",
+  "version": "0.0.1",
+  "description": "A static site based on dumi",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "npm run cesium:fix && set PORT=9002 && dumi dev",
+    "cesium:fix": "node ./scripts/cesium-fix.js",
+    "build": "father build",
+    "build:watch": "father dev",
+    "docs:build": "dumi build",
+    "docs:preview": "dumi preview"
+  },
+  "authors": [
+    "vortex"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "commitlint": {
+    "extends": [
+      "@commitlint/config-conventional"
+    ]
+  },
+  "lint-staged": {
+    "*.{md,json}": [
+      "prettier --write --no-error-on-unmatched-pattern"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^17.1.2",
+    "@commitlint/config-conventional": "^17.1.0",
+    "@turf/turf": "^6.5.0",
+    "@umijs/max": "^4.0.90",
+    "@vtx/co": "workspace:*",
+    "@vtx/cs-map": "^1.0.156",
+    "@vtx/map-icon": "^2.0.55",
+    "@vtx/modals2": "^5.0.28",
+    "@vtx/ol-map": "^1.0.178",
+    "@vtx/ol-map-layer": "^1.0.34",
+    "@vtx/player": "^1.10.6",
+    "@vtx/popup": "^0.0.16",
+    "@vtx/ui": "workspace:*",
+    "@vtx/utils": "^1.0.20",
+    "ahooks": "^3.9.5",
+    "antd": "^6.0.0",
+    "axios": "^1.6.0",
+    "babel-plugin-import": "^1.13.8",
+    "cesium": "1.90.0",
+    "classnames": "^2.5.1",
+    "dayjs": "^1.11.12",
+    "dumi": "^2.4.13",
+    "echarts": "^5.4.3",
+    "echarts-liquidfill": "^3.1.0",
+    "echarts-wordcloud": "^2.1.0",
+    "father": "^4.1.0",
+    "husky": "^8.0.1",
+    "lint-staged": "^13.0.3",
+    "lodash": "^4.17.21",
+    "prettier": "^2.7.1",
+    "qs": "^6.14.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^4.8.3"
+  }
+}

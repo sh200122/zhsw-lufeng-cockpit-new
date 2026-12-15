@@ -1,0 +1,179 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-cs-map-point-label-group {
+  display: inline-flex;
+  align-items: stretch;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 1.4px 3.5px rgba(0, 0, 0, 0.2);
+
+  .se-cs-map-point-pressure-label {
+    box-shadow: none;
+  }
+
+  .se-cs-map-point-name-label--with-pressure,
+  .se-cs-map-point-name-label--with-pressure::after,
+  .se-cs-map-point-pressure-label,
+  .se-cs-map-point-pressure-label::after {
+    box-shadow: none;
+  }
+}
+
+.se-cs-map-point-name-label {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid var(--se-cs-map-label-accent, var(--se-cs-map-label-accent-fallback, #42d9ff));
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 1.4px 3.5px rgba(0, 0, 0, 0.2);
+
+  &--with-pressure {
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    box-shadow: none;
+  }
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: rgba(19, 42, 76, 0.9);
+    z-index: 0;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 11.2px var(--se-cs-map-label-accent, var(--se-cs-map-label-accent-fallback, #42d9ff));
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  &__text {
+    position: relative;
+    z-index: 2;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    color: #fff;
+  }
+
+  &.pump-station {
+    --se-cs-map-label-accent-fallback: #00b9fe;
+    padding: 8px 16px;
+    box-shadow: 0 1.4px 3.5px rgba(42, 216, 218, 0.2);
+  }
+
+  &.pressure {
+    --se-cs-map-label-accent-fallback: #df96ff;
+  }
+
+  &.main-control {
+    --se-cs-map-label-accent-fallback: #64ff9d;
+  }
+
+  &.alarm {
+    --se-cs-map-label-accent-fallback: #fda839;
+    padding: 8px 16px;
+    box-shadow: 0 1.4px 3.5px rgba(42, 216, 218, 0.2);
+  }
+}
+
+.se-cs-map-point-pressure-label {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  padding: 8px 12px;
+  border: 1px solid var(--se-cs-map-label-accent, var(--se-cs-map-label-accent-fallback, #42d9ff));
+  border-radius: 0 4px 4px 0;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 1.4px 3.5px rgba(0, 0, 0, 0.2);
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: rgba(19, 42, 76, 0.9);
+    z-index: 0;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 11.2px var(--se-cs-map-label-accent, var(--se-cs-map-label-accent-fallback, #42d9ff));
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  &__prefix,
+  &__value,
+  &__unit {
+    position: relative;
+    z-index: 2;
+  }
+
+  &__prefix {
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: normal;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  &__value {
+    font-family: DIN, 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: normal;
+    color: transparent;
+    background: var(
+      --se-cs-map-label-value-gradient,
+      linear-gradient(-0.187deg, #0dfdf1 0.67%, #ffffff 82.08%)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  &--placeholder &__value {
+    color: rgba(255, 255, 255, 0.65);
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+
+  &__unit {
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    line-height: normal;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  &.pump-station {
+    --se-cs-map-label-accent-fallback: #00b9fe;
+    box-shadow: 0 1.4px 3.5px rgba(42, 216, 218, 0.2);
+  }
+
+  &.pressure {
+    --se-cs-map-label-accent-fallback: #df96ff;
+  }
+
+  &.main-control {
+    --se-cs-map-label-accent-fallback: #64ff9d;
+  }
+
+  &.alarm {
+    --se-cs-map-label-accent-fallback: #fda839;
+    box-shadow: 0 1.4px 3.5px rgba(42, 216, 218, 0.2);
+  }
+}

@@ -1,0 +1,33 @@
+.se-ai-moudle-flow {
+  position: absolute;
+  z-index: 10;
+  overflow: visible;
+
+  &--launcher,
+  &--open {
+    top: auto;
+    right: 24px;
+    bottom: 24px;
+    left: auto;
+    width: auto;
+  }
+
+  &-anchor {
+    position: relative;
+    width: 100px;
+    height: 100px;
+  }
+
+  &-panel-wrap {
+    position: absolute;
+    right: 24px;
+    bottom: 4px;
+    width: 356px;
+  }
+
+  &-robot-slot {
+    width: 100px;
+    height: 100px;
+    pointer-events: none;
+  }
+}

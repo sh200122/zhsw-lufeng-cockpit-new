@@ -1,0 +1,100 @@
+@import '../styles/fonts.less';
+
+.co-real-time-monitoring {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+
+  &-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 43px;
+    padding: 8px 12px;
+    border-radius: 8px;
+  }
+
+  &-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  &-label.ui-text {
+    flex-shrink: 0;
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    color: #fff;
+    text-transform: uppercase;
+  }
+
+  &-value-wrap {
+    display: flex;
+    flex-shrink: 0;
+    align-items: baseline;
+    gap: 4px;
+    // text-shadow: 0 1.454px 2.763px rgba(0, 0, 0, 0.69);
+  }
+
+  &-value.ui-text {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 0;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-transform: uppercase;
+  }
+
+  &-unit.ui-text {
+    display: inline-flex;
+    align-items: center;
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'ShiShangZhongHeiJianTi', 'PingFang SC',
+      'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    min-height: 18px;
+    line-height: 18px;
+    letter-spacing: 0;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    overflow: visible;
+  }
+
+  &-item-blue {
+    .co-real-time-monitoring-value.ui-text,
+    .co-real-time-monitoring-unit.ui-text {
+      background-image: linear-gradient(180deg, #ffffff 0%, #099ffa 100%);
+    }
+  }
+
+  &-item-green {
+    .co-real-time-monitoring-value.ui-text,
+    .co-real-time-monitoring-unit.ui-text {
+      background-image: linear-gradient(180deg, #ffffff 0%, #0de66e 100%);
+    }
+  }
+
+  &-item-gold {
+    .co-real-time-monitoring-value.ui-text,
+    .co-real-time-monitoring-unit.ui-text {
+      background-image: linear-gradient(180deg, #ffffff 0%, #f6b428 100%);
+    }
+  }
+}

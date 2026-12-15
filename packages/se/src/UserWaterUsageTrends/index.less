@@ -1,0 +1,132 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-user-water-usage-trends.co-container {
+  width: 400px;
+
+  .co-container-header {
+    z-index: 2;
+  }
+
+  .co-container-title.ui-text {
+    margin-left: 8px;
+  }
+
+  .co-container-body {
+    margin-top: 0;
+    padding: 0 0 10px;
+    background: transparent;
+    box-shadow: none;
+  }
+}
+
+.se-user-water-usage-trends {
+  &-body {
+    position: relative;
+    overflow: hidden;
+  }
+
+  &-empty-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    min-height: 218px;
+  }
+
+  &-empty.co-my-empty {
+    .co-my-empty-imgIcon {
+      width: 160px;
+      height: auto;
+    }
+
+    .co-my-empty-text {
+      color: rgba(255, 255, 255, 0.72);
+    }
+  }
+
+  &-chart-card {
+    position: relative;
+    margin-top: 20px;
+  }
+
+  &-line-chart.co-more-line-chart {
+    height: 218px;
+  }
+
+  &-reduction {
+    position: relative;
+    width: 400px;
+    height: 88px;
+    margin-top: 28px;
+    padding-top: 0;
+    cursor: pointer;
+  }
+
+  &-reduction::before {
+    position: absolute;
+    left: 0;
+    top: 36px;
+    width: 400px;
+    height: 52px;
+    background-image: url('./assets/reductionPanelBg.svg');
+    background-repeat: no-repeat;
+    background-size: 400px 52px;
+    content: '';
+    pointer-events: none;
+  }
+
+  &-reduction-title {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 225px;
+    height: 27px;
+    transform: translateX(-50%);
+  }
+
+  &-reduction-title::after {
+    position: absolute;
+    left: 0;
+    top: 17px;
+    width: 225px;
+    height: 10px;
+    background-image: url('./assets/reductionTitleGlow.svg');
+    background-repeat: no-repeat;
+    background-size: 225px 10px;
+    content: '';
+    pointer-events: none;
+  }
+
+  &-reduction-label.ui-text {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    z-index: 1;
+    padding: 0;
+    width: 225px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 17.647px;
+    line-height: 21px;
+    letter-spacing: 0.1379px;
+    color: #fff;
+    white-space: nowrap;
+    text-align: center;
+    transform: translateX(-50%);
+  }
+
+  &-reduction-value.co-more-square-info {
+    position: absolute;
+    left: 50%;
+    top: 48px;
+    z-index: 1;
+    display: inline-flex;
+    align-items: baseline;
+    gap: 12px;
+    transform: translateX(-50%);
+
+    .co-more-square-info-digits {
+      gap: 12px;
+    }
+  }
+}
+

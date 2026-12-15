@@ -1,0 +1,167 @@
+@import '@vtx/co/src/styles/fonts.less';
+
+.se-leakage-control-work {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  &-title.co-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 400px;
+    height: 36px;
+    overflow: visible;
+  }
+
+  &-divider {
+    position: absolute;
+    left: 0;
+    width: 402px;
+    height: 32px;
+    overflow: hidden;
+    border-radius: 8px 8px 0 0;
+    backdrop-filter: blur(2px);
+    background: linear-gradient(90deg, rgba(6, 35, 63, 0) 0%, #0f5da5 50%, rgba(6, 35, 63, 0) 100%);
+  }
+
+  &-divider-metrics {
+    top: 44px;
+  }
+
+  &-divider-work-orders {
+    top: 177px;
+  }
+
+  &-divider-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    opacity: 0.4;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.5) 50.104%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  &-divider-text.ui-text {
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    padding: 0;
+    transform: translateX(-50%);
+    font-family: 'ShiShangZhongHeiJianTi', 'Alibaba PuHuiTi 3.0', 'PingFang SC', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.6563px;
+    color: transparent;
+    background: linear-gradient(180deg, #ffffff 0%, #4eeef5 100%);
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    white-space: nowrap;
+  }
+
+  &-metrics-row {
+    position: absolute;
+    top: 92px;
+    left: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &-metric-item {
+    display: flex;
+    align-items: center;
+    min-height: 65px;
+  }
+
+  &-cards-viewport {
+    position: absolute;
+    top: 225px;
+    left: 0;
+    width: 400px;
+    height: 208px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &-cards-column {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 400px;
+  }
+
+  &-card.co-pipe-network-card {
+    background: rgba(0, 0, 0, 0.08);
+  }
+
+  &-card-clickable {
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+
+    &:hover {
+      transform: translateY(-1px);
+      opacity: 0.96;
+    }
+
+    &:active {
+      transform: translateY(0);
+      opacity: 0.9;
+    }
+  }
+
+  &-history-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10002;
+    pointer-events: none;
+  }
+
+  &-history-modal-mask {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 10, 24, 0.65);
+    pointer-events: auto;
+  }
+
+  &-history-modal-panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+  }
+
+  &-history-modal-body.co-general-model-body {
+    flex: 1;
+    min-height: 0;
+    height: 512px;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  &-history-modal-iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: transparent;
+  }
+
+  &-empty.ui-text {
+    padding: 32px 0 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', sans-serif;
+    font-size: 14px;
+    line-height: 22px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.65);
+  }
+}

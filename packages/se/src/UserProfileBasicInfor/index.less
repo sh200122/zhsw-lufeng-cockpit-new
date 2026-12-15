@@ -1,0 +1,52 @@
+.se-user-profile-basic-infor {
+  &-body {
+    padding: 16px;
+  }
+
+  &-columns {
+    display: flex;
+    gap: 30px;
+    width: 660px;
+    height: 194px;
+  }
+
+  &-column {
+    display: flex;
+    flex: 0 0 315px;
+    flex-direction: column;
+    gap: 31px;
+    width: 315px;
+    height: 194px;
+  }
+
+  &-field {
+    display: flex;
+    align-items: center;
+    width: 315px;
+    height: 14px;
+    min-height: 14px;
+    font-size: 14px;
+    line-height: 14px;
+    white-space: nowrap;
+  }
+
+  &-field-label,
+  &-field-colon {
+    flex-shrink: 0;
+    color: #2facff;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  &-field-value {
+    min-width: 0;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  &-field-value-ellipsis {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}

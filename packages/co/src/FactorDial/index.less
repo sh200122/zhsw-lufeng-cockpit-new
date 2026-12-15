@@ -1,0 +1,280 @@
+@import '../styles/fonts.less';
+
+.co-factor-dial {
+  --dial-percent: 0;
+  --pointer-outer-angle: 0deg;
+
+  display: inline-flex;
+  align-items: flex-start;
+  height: 80px;
+
+  &-dial {
+    position: relative;
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+  }
+
+  &-grid-scale {
+    position: absolute;
+    inset: -3px;
+    width: calc(100% + 6px);
+    height: calc(100% + 6px);
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-donut {
+    position: absolute;
+    left: 5.28px;
+    top: 4.68px;
+    width: 64.646px;
+    height: 64.646px;
+    pointer-events: none;
+  }
+
+  &-arc-track,
+  &-arc-progress {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 64.646px;
+    height: 50.294px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-arc-progress {
+    -webkit-mask-image: conic-gradient(
+      from 225deg at 50% 100%,
+      #000 0deg,
+      #000 calc(var(--dial-percent) * 2.7deg),
+      transparent calc(var(--dial-percent) * 2.7deg)
+    );
+    mask-image: conic-gradient(
+      from 225deg at 50% 100%,
+      #000 0deg,
+      #000 calc(var(--dial-percent) * 2.7deg),
+      transparent calc(var(--dial-percent) * 2.7deg)
+    );
+  }
+
+  &-pointer-pivot {
+    position: absolute;
+    left: 50%;
+    top: 51.14px;
+    z-index: 2;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+
+  &-pointer-rotate {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: rotate(var(--pointer-outer-angle));
+    transform-origin: 0 0;
+  }
+
+  &-pointer-inner {
+    position: relative;
+    transform: rotate(-90.32deg);
+    transform-origin: 0 0;
+  }
+
+  &-pointer-img {
+    position: absolute;
+    left: -1.665px;
+    top: -20px;
+    width: 3.33px;
+    height: 20px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-digits {
+    position: absolute;
+    left: 22px;
+    top: 23px;
+    display: flex;
+    align-items: center;
+    gap: 3.571px;
+    pointer-events: none;
+  }
+
+  &-digit {
+    position: relative;
+    width: 13.75px;
+    height: 20px;
+    border-radius: 1.25px;
+    background: linear-gradient(
+      180deg,
+      rgba(23, 69, 110, 0) 0%,
+      #17456e 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: 700;
+    font-size: 17.143px;
+    line-height: 12.5px;
+    letter-spacing: 0.8036px;
+    color: #57adf6;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 0.625px;
+      background: linear-gradient(
+        180deg,
+        #57adf6 0%,
+        rgba(87, 173, 246, 0) 100%
+      );
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      color: inherit;
+    }
+  }
+
+  &-digit-char {
+    display: inline-block;
+    line-height: 1;
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 20px;
+    padding-top: 9px;
+    min-width: 0;
+  }
+
+  &-label-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  &-label,
+  &-label.ui-text {
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: 14px;
+    letter-spacing: 0.125px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-help-tip-wrap {
+    display: inline-flex;
+    flex-shrink: 0;
+    line-height: 0;
+    cursor: pointer;
+  }
+
+  &-help-tip {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-value-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  &-value {
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 24px;
+    text-transform: uppercase;
+    background-image: linear-gradient(1.451deg, #099ffa 1.46%, #ffffff 79.45%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+  }
+
+  &-unit.ui-text {
+    padding: 0;
+    align-self: flex-end;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    line-height: 12px;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(1.269deg, #099ffa 1.46%, #ffffff 79.45%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+}

@@ -1,0 +1,156 @@
+.ui-gd-table.ant-table-wrapper {
+  width: 100%;
+
+  .ant-table {
+    color: #fff;
+    background: transparent;
+  }
+
+  .ant-table-container,
+  .ant-table-content > table {
+    border: none !important;
+  }
+
+  .ant-table-thead > tr > th {
+    height: auto;
+    padding: 8px 12px !important;
+    color: #fff !important;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+    background: transparent !important;
+    border-inline-end: none !important;
+    border-top: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25) !important;
+
+    &::before {
+      display: none !important;
+    }
+  }
+
+  .ant-table-thead > tr > th.ui-gd-table-head-label {
+    text-align: left !important;
+  }
+
+  .ant-table-tbody > tr > td {
+    height: auto;
+    min-height: 22px;
+    padding: 0px 12px !important;
+    border-inline-end: none !important;
+    vertical-align: middle;
+  }
+
+  .ant-table-tbody > tr > td.ui-gd-table-label-cell {
+    background: transparent !important;
+    text-align: left !important;
+  }
+
+  .ant-table-tbody > tr:not(:last-child) > td {
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.2) !important;
+  }
+
+  .ant-table-tbody > tr:last-child > td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25) !important;
+  }
+
+  .ant-table-tbody > tr > td.ui-gd-table-cell-blue,
+  .ant-table-tbody > tr > td.ui-gd-table-cell-cyan,
+  .ant-table-tbody > tr > td.ui-gd-table-cell-green {
+    padding: 0px 8px !important;
+    background: transparent !important;
+    text-align: center !important;
+  }
+
+  .ui-gd-table-cell-block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 22px;
+    margin-inline: 6px;
+    padding: 12px 12px;
+  }
+
+  .ui-gd-table-cell-block-blue {
+    background: rgba(9, 159, 250, 0.12);
+  }
+
+  .ui-gd-table-cell-block-cyan {
+    background: rgba(13, 253, 241, 0.1);
+  }
+
+  .ui-gd-table-cell-block-green {
+    background: rgba(13, 230, 110, 0.1);
+  }
+
+  .ant-table-tbody > tr:first-child > td.ui-gd-table-cell-blue .ui-gd-table-cell-block-blue {
+    border-top: 2px solid #099ffa;
+  }
+
+  .ant-table-tbody > tr:first-child > td.ui-gd-table-cell-cyan .ui-gd-table-cell-block-cyan {
+    border-top: 2px solid #0dfdf1;
+  }
+
+  .ant-table-tbody > tr:first-child > td.ui-gd-table-cell-green .ui-gd-table-cell-block-green {
+    border-top: 2px solid #0de66e;
+  }
+
+  .ant-table-tbody > tr:hover > td.ui-gd-table-cell-blue .ui-gd-table-cell-block-blue {
+    background: rgba(9, 159, 250, 0.18);
+  }
+
+  .ant-table-tbody > tr:hover > td.ui-gd-table-cell-cyan .ui-gd-table-cell-block-cyan {
+    background: rgba(13, 253, 241, 0.16);
+  }
+
+  .ant-table-tbody > tr:hover > td.ui-gd-table-cell-green .ui-gd-table-cell-block-green {
+    background: rgba(13, 230, 110, 0.16);
+  }
+
+  .ant-table-tbody > tr:hover > td.ui-gd-table-label-cell {
+    background: transparent !important;
+  }
+
+  .ui-gd-table-label {
+    display: inline-block;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  .ui-gd-table-value {
+    display: inline-block;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: normal;
+    white-space: nowrap;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .ui-gd-table-value-blue {
+    background-image: linear-gradient(0.82deg, #099ffa 1.46%, #ffffff 79.45%);
+  }
+
+  .ui-gd-table-value-cyan {
+    background-image: linear-gradient(-0.25deg, #0dfdf1 0.67%, #ffffff 82.08%);
+  }
+
+  .ui-gd-table-value-green {
+    background-image: linear-gradient(-0.22deg, #0de66e 0.67%, #ffffff 82.08%);
+  }
+
+  .ant-table-placeholder {
+    background: transparent !important;
+
+    .ant-empty-description {
+      color: rgba(255, 255, 255, 0.65);
+    }
+  }
+}

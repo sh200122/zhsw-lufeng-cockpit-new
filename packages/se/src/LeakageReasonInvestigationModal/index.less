@@ -1,0 +1,163 @@
+@import '@vtx/co/styles/fonts.less';
+
+@content-width: 1400px;
+
+.se-leakage-reason-investigation-modal {
+  &-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10002;
+    pointer-events: none;
+  }
+
+  &-mask {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 10, 24, 0.65);
+    pointer-events: auto;
+  }
+
+  &-panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+  }
+
+  &-model.co-marketing-model {
+    overflow: visible;
+  }
+
+  &-model.co-marketing-model .co-marketing-model-header {
+    overflow: visible;
+  }
+
+  &-extra {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  &-partition-tree-field {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 4px;
+  }
+
+  &-partition-tree-label {
+    flex-shrink: 0;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    color: rgba(255, 255, 255, 0.85);
+    white-space: nowrap;
+  }
+
+  &-partition-tree-select.ui-tree-select.ant-select,
+  &-partition-tree-select.ui-tree-select.ant-tree-select {
+    border-width: 1px !important;
+    border-radius: 4px !important;
+    background: rgba(0, 36, 68, 0.72) !important;
+    box-shadow: none !important;
+
+    .ant-select-selector,
+    &.ant-select-borderless .ant-select-selector {
+      border-radius: 4px !important;
+    }
+  }
+
+  &-partition-tree-field {
+    .ui-tree-select-dropdown {
+      z-index: 10003;
+    }
+  }
+
+  &-month-picker.ui-date-picker {
+    flex-shrink: 0;
+
+    .ui-date-picker-control {
+      width: 201px;
+      height: 28px;
+      border: 1px solid #2372dc;
+      border-radius: 4px;
+      background: rgba(0, 36, 68, 0.72);
+    }
+  }
+
+  &-body.co-marketing-model-body {
+    height: 595px;
+    padding: 16px;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  &-scroll {
+    width: @content-width;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-sizing: border-box;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+  }
+
+  &-block {
+    width: @content-width;
+    flex-shrink: 0;
+  }
+
+  .se-explosion-reason {
+    width: @content-width;
+
+    &-container.co-marketing-container {
+      width: @content-width;
+    }
+  }
+
+  .se-nighttime-leakage {
+    width: @content-width;
+
+    &-container.co-marketing-container {
+      width: @content-width;
+    }
+  }
+
+  .se-partition-health-reasons {
+    width: @content-width;
+
+    &-container.co-marketing-container {
+      width: @content-width;
+    }
+  }
+
+  .se-problem-diagnosis {
+    width: @content-width;
+
+    &.co-marketing-container,
+    .co-marketing-container {
+      width: @content-width;
+    }
+  }
+
+  .se-recommended-measures {
+    width: @content-width;
+
+    &.co-marketing-container,
+    .co-marketing-container {
+      width: @content-width;
+    }
+  }
+}

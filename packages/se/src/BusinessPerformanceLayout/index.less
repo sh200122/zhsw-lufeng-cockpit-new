@@ -1,0 +1,23 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-business-performance-layout {
+  position: relative;
+  width: 402px;
+  height: 640px;
+  box-sizing: border-box;
+
+  &-toolbar {
+    position: absolute;
+    top: 0;
+    left: 1px;
+    right: 0;
+    z-index: 2;
+  }
+
+  &-business-performance,
+  &-realtime-monitoring {
+    position: absolute;
+    left: 0;
+    z-index: 1;
+  }
+}

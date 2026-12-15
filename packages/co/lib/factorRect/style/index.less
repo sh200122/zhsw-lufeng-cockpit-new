@@ -1,0 +1,44 @@
+.co-factor-rect {
+  display: flex;
+  align-items: center;
+
+  &-left {
+    // margin-right: 15px;
+    text-align: center;
+    position: relative;
+    margin-right: 9px;
+
+    background-image: url('../assets/leftBg.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  &-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+
+    background-image: url('../assets/bg.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    min-width: 170px;
+
+  }
+
+  &.red {
+    filter: hue-rotate(145deg);
+  }
+
+  &.green {
+    filter: hue-rotate(300deg);
+  }
+
+  &.yellow {
+    filter: hue-rotate(210deg) saturate(150%)
+  }
+
+  &.orange {
+    filter: hue-rotate(180deg);
+  }
+}

@@ -1,0 +1,157 @@
+@import '../styles/fonts.less';
+
+.co-ai-moudle {
+  position: relative;
+  width: 110.4px;
+  height: 123.2px;
+  overflow: visible;
+  cursor: default;
+
+  &[role='button'] {
+    cursor: pointer;
+  }
+
+  &-glow {
+    position: absolute;
+    left: 38.6px;
+    top: 2.4px;
+    width: 76px;
+    height: 76px;
+    opacity: 0.5;
+    mask-repeat: no-repeat;
+    mask-size: 76px 76px;
+    mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: 76px 76px;
+    -webkit-mask-position: center;
+    pointer-events: none;
+  }
+
+  &-glow-img {
+    position: absolute;
+    left: -47.661px;
+    top: -26.621px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-avatar {
+    position: absolute;
+    left: 12.6px;
+    top: -2px;
+    width: 80px;
+    height: 80px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-line {
+    position: absolute;
+    width: 8px;
+    height: 40px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: top center;
+    }
+  }
+
+  &-line-1 {
+    left: 6.2px;
+    top: 26.2px;
+  }
+
+  &-line-2 {
+    left: 99.2px;
+    top: 42px;
+  }
+
+  &-line-3 {
+    left: 31.2px;
+    top: 83.2px;
+  }
+
+  &-line-4 {
+    left: 73.6px;
+    top: 54.4px;
+  }
+
+  &-shadow-wide {
+    position: absolute;
+    left: 0;
+    top: 52px;
+    width: 110.4px;
+    height: 22.4px;
+    line-height: 0;
+    pointer-events: none;
+    animation: co-ai-moudle-shadow-wide-float 4s ease-in-out infinite;
+
+    @keyframes co-ai-moudle-shadow-wide-float {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-8px);
+      }
+    }
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-shadow-narrow {
+    position: absolute;
+    left: 13.6px;
+    top: 77.6px;
+    width: 80px;
+    height: 22.4px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-label.ui-text {
+    position: absolute;
+    left: 50%;
+    top: 39.2px;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 18px;
+    line-height: normal;
+    color: #fff;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.5);
+    white-space: nowrap;
+    padding: 0;
+  }
+}

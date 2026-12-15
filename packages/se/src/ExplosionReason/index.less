@@ -1,0 +1,249 @@
+@import '@vtx/co/styles/fonts.less';
+
+@card-bg-default: './assets/cardBgLevelDefault.svg';
+@card-bg-level3: './assets/cardBgLevel3.svg';
+
+.se-explosion-reason {
+  width: var(--module-width, 1568px);
+  height: 297px;
+
+  &-container.co-marketing-container {
+    width: var(--module-width, 1568px);
+    height: 297px;
+    border-color: #1064a7;
+    border-radius: 8px;
+    background: rgba(0, 155, 233, 0.1);
+  }
+
+  &-body.co-marketing-container-body {
+    position: relative;
+    padding: 0;
+
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 76px;
+      border-top: 1px solid rgba(12, 154, 255, 0.15);
+      pointer-events: none;
+    }
+  }
+
+  &-titles {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    height: 76px;
+    gap: 4px;
+    justify-content: center;
+    padding: 12px 16px 12px 28px;
+  }
+
+  &-title.ui-text {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(180deg, #ffffff 0%, #099ffa 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-sub-title.ui-text {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #ffffff;
+  }
+
+  &-summary-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  &-summary {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 228px;
+    height: 48px;
+  }
+
+  &-summary-bg {
+    position: absolute;
+    left: 21px;
+    top: 5px;
+    width: 207px;
+    height: 36px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &-summary-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 42px;
+    height: 48px;
+    line-height: 0;
+
+    .ui-icon-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &-summary-content {
+    position: absolute;
+    inset: 0;
+  }
+
+  &-summary-label.ui-text {
+    position: absolute;
+    top: 16px;
+    left: 50px;
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    color: #ffffff;
+    white-space: nowrap;
+  }
+
+  &-summary-value-wrap {
+    position: absolute;
+    top: 15px;
+    left: 187px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+  }
+
+  &-summary-value.ui-text {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(180deg, #ffffff 0%, #ff4d4d 99.71%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-summary-unit.ui-text {
+    padding: 0;
+    font-family: Inter, 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    color: #ffffff;
+  }
+
+  &-cards-viewport {
+    width: calc(var(--module-width, 1568px) - 33px);
+    height: 96px;
+    margin-top: 21px;
+    margin-left: 17px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  &-cards-stage {
+    display: flex;
+    gap: 16px;
+    height: 96px;
+  }
+
+  &-scrollbar {
+    width: 580px;
+    height: 4px;
+    margin: 0 auto 0;
+    overflow: hidden;
+  }
+
+  &-scrollbar-thumb {
+    height: 4px;
+    border-radius: 999px;
+    will-change: transform;
+  }
+
+  &-pipe-card.co-pipe-network-card {
+    flex-shrink: 0;
+    width: 428px;
+    height: 96px;
+    background: url(@card-bg-default) no-repeat 0 0 / 100% 100%;
+  }
+
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-level-row-split {
+    gap: 24px;
+  }
+
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-body {
+    top: 40px;
+    gap: 15px;
+  }
+
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-pipeline-title.ui-text,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-status-text.ui-text,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-pipeline-title.ui-text {
+    font-size: 16px;
+  }
+
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-level-row-split .co-pipe-network-card-row,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-level-row-split .co-pipe-network-card-label-text,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-level-row-split .co-pipe-network-card-label-colon,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-level-row-split .co-pipe-network-card-value.ui-text,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-body > .co-pipe-network-card-row,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-body > .co-pipe-network-card-row .co-pipe-network-card-label-text,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-body > .co-pipe-network-card-row .co-pipe-network-card-label-colon,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-body > .co-pipe-network-card-row .co-pipe-network-card-value.ui-text {
+    font-size: 12px;
+    line-height: normal;
+  }
+
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-value-code.ui-text,
+  &-pipe-card.co-pipe-network-card .co-pipe-network-card-value-time.ui-text {
+    font-size: 12px;
+    line-height: normal;
+  }
+
+  &-pipe-card.co-pipe-network-card.co-pipe-network-card-level3 {
+    background-image: url(@card-bg-level3);
+  }
+
+  &-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(var(--module-width, 1568px) - 33px);
+    height: 96px;
+    margin-top: 21px;
+    margin-left: 17px;
+  }
+
+  &-empty-state.co-my-empty {
+    min-height: auto;
+  }
+}

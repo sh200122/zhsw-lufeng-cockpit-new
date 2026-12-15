@@ -1,0 +1,204 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-user-behavior-profile-panel {
+  position: relative;
+  width: 456px;
+  height: 305px;
+  color: #fff;
+  background: rgba(0, 155, 233, 0.1);
+  border: 1px solid #1064a7;
+  border-radius: 8px;
+  box-sizing: border-box;
+
+  &-header {
+    display: flex;
+    align-items: center;
+    height: 48px;
+    padding: 0 16px;
+    border-bottom: 1px solid rgba(12, 154, 255, 0.15);
+    box-sizing: border-box;
+  }
+
+  &-title {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-body {
+    position: relative;
+    height: 257px;
+  }
+
+  &-summary {
+    position: absolute;
+    left: 95px;
+    top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 246px;
+    height: 38px;
+    padding: 0 16px;
+    border-radius: 12px;
+    background: rgba(7, 78, 126, 0.34);
+    box-sizing: border-box;
+  }
+
+  &-summary-item {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  &-summary-label,
+  &-summary-colon {
+    color: #2facff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 14px;
+  }
+
+  &-summary-value {
+    color: #fff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 14px;
+  }
+
+  &-chart-wrap {
+    position: absolute;
+    left: 29px;
+    top: 77px;
+    width: 158px;
+    height: 158px;
+  }
+
+  &-pie-chart.co-pie-chart {
+    width: 158px;
+    height: 158px;
+
+    .co-pie-chart-legend,
+    .co-pie-chart-center {
+      display: none;
+    }
+
+    .co-pie-chart-chart {
+      width: 158px !important;
+      height: 158px !important;
+    }
+  }
+
+  &-chart-center {
+    position: absolute;
+    left: 58px;
+    top: 60px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 42px;
+    pointer-events: none;
+  }
+
+  &-chart-total {
+    background: linear-gradient(180deg, #ffffff 0%, #ff4d4d 99.71%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-family: 'D-DIN Exp', Barlow, DINPro, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 22px;
+    letter-spacing: 0.3437px;
+    white-space: nowrap;
+  }
+
+  &-chart-total-label {
+    margin-top: 4px;
+    color: #fff;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    letter-spacing: -0.375px;
+    white-space: nowrap;
+  }
+
+  &-rank-list {
+    position: absolute;
+    left: 219px;
+    top: 74px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 208px;
+  }
+
+  &-rank-item {
+    display: grid;
+    grid-template-columns: 8px 72px 58px 42px;
+    align-items: center;
+    column-gap: 10px;
+    width: 100%;
+  }
+
+  &-rank-dot {
+    width: 8px;
+    height: 8px;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    box-sizing: border-box;
+  }
+
+  &-rank-name {
+    color: #fff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    white-space: nowrap;
+  }
+
+  &-rank-value {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: 4px;
+    white-space: nowrap;
+  }
+
+  &-rank-count {
+    color: #fff;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16px;
+  }
+
+  &-rank-unit {
+    color: #fff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    letter-spacing: 6px;
+    white-space: nowrap;
+  }
+
+  &-rank-percent {
+    justify-self: end;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 13px;
+    letter-spacing: 0.2031px;
+    white-space: nowrap;
+  }
+}

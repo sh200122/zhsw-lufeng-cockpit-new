@@ -1,0 +1,49 @@
+.co-factor-line-progress {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(250, 250, 250, 0) 0%, rgba(19, 147, 255, 0.1) 50%, rgba(250, 250, 250, 0) 100%, );
+  padding: 6px;
+
+  &-rate {
+    width: 48%;
+    margin: 0 10px;
+    background-color: rgba(250, 250, 250, 0.1);
+    height: 5px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+
+    &-bar {
+      height: 100%;
+      background: linear-gradient(90deg, rgba(13, 230, 110, 0.1) 0%, #0DE66E 100%);
+      border-radius: 4px;
+      z-index: 99;
+    }
+
+    &-point {
+      margin-left: -8px;
+      margin-bottom: 3px;
+    }
+  }
+
+  &-icon {
+    width: 40px;
+    margin-right: 14px;
+  }
+
+  // &.red {
+  //   filter: hue-rotate(145deg);
+  // }
+
+  // &.green {
+  //   filter: hue-rotate(300deg);
+  // }
+
+  // &.yellow {
+  //   filter: hue-rotate(210deg) saturate(150%)
+  // }
+
+  // &.orange {
+  //   filter: hue-rotate(180deg);
+  // }
+}

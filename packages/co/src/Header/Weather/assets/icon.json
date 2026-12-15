@@ -1,0 +1,129 @@
+{
+    "多云": {
+        "hover": "https://open.itboy.net/images/tianqi/cloud.png",
+        "image": "https://open.itboy.net/images/tianqi/cloud2.png",
+        "image1": "yun.gif"
+    },
+    "晴": {
+        "hover": "https://open.itboy.net/images/tianqi/fine.png",
+        "image": "https://open.itboy.net/images/tianqi/fine2.png",
+        "image1": "qing.gif"
+    },
+    "阴": {
+        "hover": "https://open.itboy.net/images/tianqi/overcast.png",
+        "image": "https://open.itboy.net/images/tianqi/overcast2.png",
+        "image1": "yun.gif"
+    },
+    "小雨": {
+        "hover": "https://open.itboy.net/images/tianqi/small_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/small_rain2.png",
+        "image1": "yu.gif"
+    },
+    "小到中雨": {
+        "hover": "https://open.itboy.net/images/tianqi/stom_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/stom_rain2.png",
+        "image1": "yu.gif"
+    },
+    "大雨": {
+        "hover": "https://open.itboy.net/images/tianqi/big_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/big_rain2.png",
+        "image1": "yu.gif"
+    },
+    "中到大雨": {
+        "hover": "https://open.itboy.net/images/tianqi/big_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/big_rain2.png",
+        "image1": "yu.gif"
+    },
+    "暴雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mbig_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mbig_rain2.png",
+        "image1": "yu.gif"
+    },
+    "大暴雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mbig_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mbig_rain2.png",
+        "image1": "yu.gif"
+    },
+    "特大暴雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mbig_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mbig_rain2.png",
+        "image1": "yu.gif"
+    },
+    "大到暴雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mbig_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mbig_rain2.png",
+        "image1": "yu.gif"
+    },
+    "暴雨到大暴雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mbig_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mbig_rain2.png",
+        "image1": "yu.gif"
+    },
+    "大暴雨到特大暴雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mbig_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mbig_rain2.png",
+        "image1": "yu.gif"
+    },
+    "雨夹雪": {
+        "hover": "https://open.itboy.net/images/tianqi/rain_snow.png",
+        "image": "https://open.itboy.net/images/tianqi/rain_snow2.png",
+        "image1": "xue.gif"
+    },
+    "阵雪": {
+        "hover": "https://open.itboy.net/images/tianqi/quick_snow.png",
+        "image": "https://open.itboy.net/images/tianqi/quick_snow2.png",
+        "image1": "xue.gif"
+    },
+    "雾": {
+        "hover": "https://open.itboy.net/images/tianqi/fog.png",
+        "image": "https://open.itboy.net/images/tianqi/fog2.png"
+    },
+    "沙尘暴": {
+        "hover": "https://open.itboy.net/images/tianqi/sand.png",
+        "image": "https://open.itboy.net/images/tianqi/sand2.png"
+    },
+    "浮尘": {
+        "hover": "https://open.itboy.net/images/tianqi/sand.png",
+        "image": "https://open.itboy.net/images/tianqi/sand2.png"
+    },
+    "扬沙": {
+        "hover": "https://open.itboy.net/images/tianqi/sand.png",
+        "image": "https://open.itboy.net/images/tianqi/sand2.png"
+    },
+    "强沙尘暴": {
+        "hover": "https://open.itboy.net/images/tianqi/sand.png",
+        "image": "https://open.itboy.net/images/tianqi/sand2.png"
+    },
+    "雾霾": {
+        "hover": "https://open.itboy.net/images/tianqi/sand.png",
+        "image": "https://open.itboy.net/images/tianqi/sand2.png"
+    },
+    "冻雨": {
+        "hover": "https://open.itboy.net/images/tianqi/ice_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/ice_rain2.png",
+        "image1": "yu.gif"
+    },
+    "中雨": {
+        "hover": "https://open.itboy.net/images/tianqi/mid_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/mid_rain2.png",
+        "image1": "yu.gif"
+    },
+    "雷阵雨伴有冰雹": {
+        "hover": "https://open.itboy.net/images/tianqi/quick_rain_ice2.png"
+    },
+    "阵雨": {
+        "hover": "https://open.itboy.net/images/tianqi/quick_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/quick_rain2.png",
+        "image1": "yu.gif"
+    },
+    "雷阵雨": {
+        "hover": "https://open.itboy.net/images/tianqi/lquick_rain.png",
+        "image": "https://open.itboy.net/images/tianqi/lquick_rain2.png",
+        "image1": "yu.gif"
+    },
+    "无天气类型": {
+        "hover": "https://open.itboy.net/images/tianqi/unknown.png",
+        "image": "https://open.itboy.net/images/tianqi/unknown2.png",
+        "image1": "yu.gif"
+    }
+}

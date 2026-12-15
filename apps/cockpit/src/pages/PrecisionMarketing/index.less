@@ -1,0 +1,104 @@
+.precision-marketing {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+
+  &-left {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    z-index: 2;
+
+    .co-wrap-content {
+      gap: 8px;
+    }
+  }
+
+  &-right {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    z-index: 2;
+  }
+
+  &-center {
+    position: absolute;
+    top: 80px;
+    left: 483px;
+    z-index: 2;
+    width: 984px;
+    height: 547px;
+    pointer-events: none;
+  }
+
+  &-total-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: auto;
+  }
+
+  &-sales-trend {
+    position: absolute;
+    top: 218px;
+    left: 0;
+    pointer-events: auto;
+  }
+
+  &-ai {
+    position: absolute;
+    right: 444px;
+    bottom: 18px;
+    z-index: 3;
+  }
+
+  &-surge-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10002;
+    pointer-events: none;
+  }
+
+  &-surge-modal-mask {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 10, 24, 0.65);
+    pointer-events: auto;
+  }
+
+  &-surge-modal-panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+  }
+
+  &-surge-modal.co-marketing-model {
+    height: 622px;
+    min-height: 622px;
+    overflow: hidden;
+  }
+
+  &-surge-modal-body.co-marketing-model-body {
+    height: 600px;
+    overflow: hidden;
+
+    > div {
+      height: 100% !important;
+      max-height: 100% !important;
+      overflow: hidden !important;
+    }
+
+    .vtx-page--table {
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .vtx-table-content,
+    .vtx-table-wrap {
+      overflow: hidden;
+    }
+  }
+}

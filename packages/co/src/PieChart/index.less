@@ -1,0 +1,211 @@
+@import '../styles/fonts.less';
+
+.co-pie-chart {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: fit-content;
+
+  &-chart {
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  &-donut-bg {
+    position: absolute;
+    inset: 0;
+    line-height: 0;
+    pointer-events: none;
+    animation: co-pie-chart-bg-rotate 5s linear infinite;
+    transform-origin: center center;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-echarts {
+    position: relative;
+    z-index: 1;
+  }
+
+  &-center {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    pointer-events: none;
+  }
+
+  &-total.ui-text {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-total-label.ui-text {
+    padding: 0;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-shrink: 0;
+
+    &-scrollable {
+      overflow-x: hidden;
+      overflow-y: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  &-legend-item {
+    display: grid;
+    grid-template-columns: minmax(calc(20px + 5em), 1fr) 52px 48px;
+    column-gap: 16px;
+    align-items: center;
+    width: 100%;
+    cursor: pointer;
+    user-select: none;
+    transition: opacity 0.2s ease;
+
+    &-inactive {
+      opacity: 0.35;
+
+      .co-pie-chart-legend-dot {
+        border-color: rgba(255, 255, 255, 0.45);
+      }
+
+      .co-pie-chart-legend-name.ui-text,
+      .co-pie-chart-legend-value.ui-text,
+      .co-pie-chart-legend-unit.ui-text,
+      .co-pie-chart-legend-percent.ui-text {
+        color: rgba(255, 255, 255, 0.45) !important;
+      }
+    }
+  }
+
+  &-legend-left {
+    display: flex;
+    grid-column: 1;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  &-legend-dot {
+    flex-shrink: 0;
+    box-sizing: border-box;
+    width: 8px;
+    height: 8px;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+  }
+
+  &-legend-name.ui-text {
+    display: block;
+    flex: 1;
+    min-width: 5em;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    color: #fff;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &-legend-right {
+    display: contents;
+  }
+
+  &-legend-value-row {
+    display: flex;
+    grid-column: 2;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 4px;
+    box-sizing: border-box;
+    width: 42px;
+    text-align: right;
+  }
+
+  &-legend-value.ui-text {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-legend-unit.ui-text {
+    padding: 0;
+    font-family: Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-legend-percent.ui-text {
+    padding: 0;
+    grid-column: 3;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    width: 28px;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 13px;
+    letter-spacing: 0.2031px;
+    text-align: right;
+    white-space: nowrap;
+  }
+}
+
+@keyframes co-pie-chart-bg-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.co-pie-chart-tooltip {
+  z-index: 1000 !important;
+}

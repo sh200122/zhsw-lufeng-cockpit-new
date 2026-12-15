@@ -1,0 +1,37 @@
+.ui-capsule-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 104px;
+  height: 36px;
+  padding: 0 16px;
+  border: 1px solid #00c3ff;
+  border-radius: 47px;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+
+  &-bg {
+    position: absolute;
+    inset: 3px;
+    background-image: url('../assets/capsule.svg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    border-radius: 14px;
+    pointer-events: none;
+  }
+
+  &-text {
+    position: relative;
+    z-index: 1;
+    font-family: ShiShangZhongHeiJianTi, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: normal;
+    color: #fff;
+    text-shadow: 0 0 4px rgba(210, 254, 255, 0.25);
+    white-space: nowrap;
+  }
+}

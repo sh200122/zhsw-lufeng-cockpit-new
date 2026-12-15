@@ -1,0 +1,191 @@
+@import '@vtx/co/styles/fonts.less';
+
+@water-total-info-width: 979px;
+@water-total-info-title-height: 36px;
+@water-total-info-title-bg-left: 34px;
+@water-total-info-title-bg-top: 2px;
+@water-total-info-title-bg-width: 945px;
+@water-total-info-title-bg-height: 32px;
+@water-total-info-header-wave-left: 316.65px;
+@water-total-info-header-wave-top: -0.18px;
+
+.se-water-total-info {
+  position: relative;
+  box-sizing: border-box;
+  width: @water-total-info-width;
+  height: 219px;
+  overflow: visible;
+
+  &-floor,
+  &-drops,
+  &-cube,
+  &-cube-badge {
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &-floor .ui-image-img {
+    object-fit: cover;
+  }
+
+  &-drops .ui-image-img,
+  &-cube .ui-image-img,
+  &-cube-badge .ui-image-img {
+    object-fit: contain;
+  }
+
+  &-title-bar.co-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: @water-total-info-width;
+
+    .co-container-header {
+      width: @water-total-info-width;
+      height: @water-total-info-title-height;
+    }
+
+    .co-container-header-bg {
+      position: absolute;
+      top: @water-total-info-title-bg-top;
+      left: @water-total-info-title-bg-left;
+      box-sizing: border-box;
+      width: @water-total-info-title-bg-width !important;
+      height: @water-total-info-title-bg-height !important;
+      overflow: hidden;
+      background: linear-gradient(90deg, rgba(0, 132, 255, 0) 0%, rgba(42, 198, 255, 0.3) 100%);
+      border: 1px solid rgba(4, 180, 255, 0);
+      border-radius: 0 80px 80px 0;
+
+      .ui-image-img {
+        display: none;
+      }
+    }
+
+    .co-container-header-wave {
+      top: @water-total-info-header-wave-top;
+      right: auto;
+      left: @water-total-info-header-wave-left;
+      width: 76.358px;
+      height: 39.941px;
+    }
+
+    .co-container-icon-wrap {
+      top: -1px;
+      width: 44px;
+      height: 36px;
+      overflow: visible;
+    }
+
+    .co-container-icon.ui-icon {
+      top: -6px;
+      width: 48px;
+      height: 48px;
+    }
+
+    .co-container-title.ui-text {
+      position: relative;
+      top: 1px;
+      margin-top: 0;
+      margin-left: 8px;
+    }
+  }
+
+  &-floor {
+    position: absolute;
+    top: 139px;
+    left: 3px;
+    z-index: 0;
+    width: 702px;
+    height: 80px;
+    line-height: 0;
+    opacity: 0.8;
+    pointer-events: none;
+  }
+
+  &-drops {
+    position: absolute;
+    top: 72px;
+    left: 764px;
+    z-index: 1;
+    width: 180px;
+    height: 90px;
+    line-height: 0;
+    pointer-events: none;
+  }
+
+  &-cube-wrap {
+    position: absolute;
+    top: 55px;
+    left: 762px;
+    z-index: 2;
+    width: 190px;
+    height: 140px;
+    pointer-events: none;
+  }
+
+  &-cube {
+    position: absolute;
+    width: 190px;
+    height: 140px;
+    line-height: 0;
+    inset: 0;
+  }
+
+  &-cube-badge {
+    position: absolute;
+    top: 0;
+    left: 65px;
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+  }
+
+  &-metrics {
+    position: absolute;
+    z-index: 3;
+    pointer-events: none;
+    inset: 0;
+  }
+
+  &-metric {
+    position: absolute;
+    flex-shrink: 0;
+  }
+
+  &-metric-circular {
+    width: 189px;
+  }
+
+  &-metric-dial {
+    width: 211px;
+  }
+
+  &-metric-increase {
+    top: 62px;
+    left: 244px;
+  }
+
+  &-metric-decrease {
+    top: 62px;
+    left: 11px;
+  }
+
+  &-metric-zeroUse {
+    top: 64px;
+    left: 494px;
+  }
+
+  &-metric-clickable {
+    cursor: pointer;
+    pointer-events: auto;
+  }
+
+  &-label-number {
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+  }
+}

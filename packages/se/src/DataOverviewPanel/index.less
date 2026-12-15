@@ -1,0 +1,43 @@
+.se-data-overview-panel {
+  position: relative;
+  box-sizing: border-box;
+  width: 330px;
+  height: 282px;
+  overflow: hidden;
+  border: 1px solid rgba(61, 106, 157, 0.7);
+  border-radius: 4px;
+  background: linear-gradient(180deg, rgba(5, 21, 43, 0.92) 0%, rgba(4, 15, 31, 0.92) 100%);
+
+  &-title.ui-text {
+    position: absolute;
+    left: 50%;
+    top: 15px;
+    transform: translateX(-50%);
+    width: 64px;
+    height: 14px;
+    padding: 0;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 14px;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  &-grid {
+    position: absolute;
+    left: 18px;
+    top: 45px;
+    display: grid;
+    grid-template-columns: 120px 120px;
+    column-gap: 55px;
+    row-gap: 16px;
+    width: 295px;
+  }
+
+  &-item.co-configuration-factor {
+    width: 120px;
+    min-width: 120px;
+  }
+}

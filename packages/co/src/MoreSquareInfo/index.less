@@ -1,0 +1,66 @@
+.co-more-square-info {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+
+  &-digits {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  &-digit {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 26px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    background-image: url('./assets/bg.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      line-height: 20px;
+      text-align: center;
+      // text-shadow: 0 1.454px 2.763px rgba(0, 0, 0, 0.69);
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      background: linear-gradient(180deg, #ffffff 0%, #00ecf4 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+  }
+
+  &-digit-char {
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 20px;
+    text-align: center;
+    text-shadow: 0 1.454px 2.763px rgba(0, 0, 0, 0.69);
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background: linear-gradient(180deg, #ffffff 0%, #00ecf4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  &-unit.ui-text {
+    padding: 0;
+    flex-shrink: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: normal;
+    letter-spacing: 0.28px;
+    color: #fff;
+    white-space: nowrap;
+  }
+}

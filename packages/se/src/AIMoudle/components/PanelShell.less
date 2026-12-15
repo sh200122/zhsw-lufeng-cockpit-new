@@ -1,0 +1,62 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-ai-moudle-panel {
+  position: relative;
+  box-sizing: border-box;
+  width: 356px;
+  padding: 16px;
+  overflow: visible;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background:
+    linear-gradient(rgba(8, 25, 47, 0.8), rgba(8, 25, 47, 0.8)) padding-box,
+    linear-gradient(90deg, #af6ffa 0%, #00eeff 100%) border-box;
+  background-clip: padding-box, border-box;
+  backdrop-filter: blur(2px);
+
+  &--with-robot {
+    margin-top: 36px;
+  }
+
+  &-body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+  }
+
+  &-close {
+    position: absolute;
+    top: 2px;
+    right: 0;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+
+  &-close-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    line-height: 0;
+  }
+
+  &-footer {
+    flex-shrink: 0;
+    width: 100%;
+    margin-top: 12px;
+  }
+}

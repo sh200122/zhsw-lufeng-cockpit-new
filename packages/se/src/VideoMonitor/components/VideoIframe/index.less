@@ -1,0 +1,56 @@
+.se-video-monitor-iframe-wrapper {
+  position: relative;
+  display: flex;
+  width: 580px;
+  height: 300px;
+  align-items: center;
+  justify-content: center;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border: 0;
+    border-radius: 16px;
+  }
+}
+
+.se-video-monitor-iframe-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.28);
+  border-radius: 16px;
+}
+
+.se-video-monitor-iframe-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: se-video-monitor-spin 0.9s linear infinite;
+}
+
+.se-video-monitor-iframe-loading-text {
+  font-family: Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+@keyframes se-video-monitor-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

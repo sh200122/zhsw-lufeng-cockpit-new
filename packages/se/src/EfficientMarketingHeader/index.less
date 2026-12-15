@@ -1,0 +1,149 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-efficient-marketing-header {
+  &-section {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 31px;
+    flex-shrink: 0;
+  }
+
+  &-section-icon {
+    flex-shrink: 0;
+    line-height: 0;
+  }
+
+  &-section-title.ui-text {
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: normal;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(22, 141, 215, 0.8);
+    white-space: nowrap;
+  }
+
+  &-facility-picker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 199px;
+    height: 32px;
+    padding: 6px 8px;
+    box-sizing: border-box;
+    border-radius: 8px 8px 0 0;
+    backdrop-filter: blur(2px);
+    background: linear-gradient(
+      90deg,
+      rgba(6, 35, 63, 0) 0%,
+      rgba(15, 93, 165, 0.5) 50%,
+      rgba(6, 35, 63, 0) 100%
+    );
+    flex-shrink: 0;
+  }
+
+  &-facility-inner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  &-facility-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    height: 12px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 15px;
+      height: 12px;
+      object-fit: contain;
+    }
+
+    &:disabled {
+      cursor: not-allowed;
+      opacity: 0.35;
+    }
+  }
+
+  &-facility-arrow-prev {
+    transform: scaleX(-1);
+  }
+
+  &-facility-name.ui-text {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.9375px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(0deg, #4eeef5 0%, #fff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 32px;
+    flex-shrink: 0;
+  }
+
+  &-toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  &-year-picker.ui-date-picker {
+    flex-shrink: 0;
+
+    .ui-date-picker-control {
+      width: 201px;
+      height: 28px;
+      border: 1px solid #2372dc;
+      border-radius: 4px;
+      background: rgba(16, 43, 72, 0.5);
+      box-shadow: none;
+    }
+
+    .ui-date-picker-field.ant-picker {
+      width: 100%;
+      height: 100%;
+      padding: 6px 12px;
+      box-sizing: border-box;
+    }
+
+    .ant-picker-input > input {
+      font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 14px;
+      line-height: 14px;
+      color: #fff;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+.ui-bottom-nav-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background-image: url('../assets/bottom.png');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+  cursor: pointer;
+  user-select: none;
+
+  &-active {
+    background-image: url('../assets/bottomActive.png');
+  }
+
+  &-text {
+    font-family: ShiShangZhongHeiJianTi, sans-serif;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0.9375px;
+    white-space: nowrap;
+    background-image: linear-gradient(0deg, #4eeef5 0%, #ffffff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  &-active &-text {
+    background-image: linear-gradient(0deg, #f6b428 0.207%, #ffffff 84.858%);
+  }
+}

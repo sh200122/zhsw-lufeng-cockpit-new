@@ -1,0 +1,490 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-water-fee-collection.co-container {
+  .co-container-header {
+    height: 36px;
+  }
+
+  .co-container-header-main {
+    height: 36px;
+    box-sizing: border-box;
+  }
+
+  .co-container-icon-wrap {
+    width: 42px;
+    height: 36px;
+  }
+
+  .co-container-icon.ui-icon {
+    left: 1px;
+    top: -6px;
+  }
+
+  .co-container-title.ui-text {
+    display: block;
+    flex: 1 1 auto;
+    min-width: 0;
+    flex-shrink: 1;
+    margin-left: 13px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.se-water-fee-collection {
+  width: 400px;
+  height: 618px;
+
+  &.se-water-fee-collection--payment-channel {
+    height: 614px;
+  }
+
+  &-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 24px;
+  }
+
+  &-empty-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+  }
+
+  &-trend-empty-wrap {
+    min-height: 211px;
+    margin-top: 16px;
+  }
+
+  &-payment-empty-wrap {
+    min-height: 412px;
+    margin-top: 16px;
+  }
+
+  &-empty.co-my-empty {
+    .co-my-empty-imgIcon {
+      width: 160px;
+      height: auto;
+    }
+
+    .co-my-empty-text {
+      color: rgba(255, 255, 255, 0.72);
+    }
+  }
+
+  &-metrics {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 69px;
+    min-height: 133px;
+    padding: 0 20px 0 47px;
+  }
+
+  &-metric {
+    width: 132px;
+  }
+
+  &-metric-double {
+    width: 132px;
+  }
+
+  &-metric-empty-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 132px;
+    gap: 8px;
+
+    .co-fan-chart-value.ui-text {
+      opacity: 0;
+    }
+  }
+
+  &-metric-empty-value {
+    position: absolute;
+    top: 49px;
+    left: 50%;
+    z-index: 2;
+    min-width: 56px;
+    padding: 0 8px;
+    box-sizing: border-box;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    background: transparent;
+    color: #fff;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 23px;
+  }
+
+  &-metric-empty-compares {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &-metric-empty-compare-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &-metric-empty-compare-label {
+    color: #fff;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    white-space: nowrap;
+  }
+
+  &-metric-empty-compare-value {
+    color: #fff;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    white-space: nowrap;
+  }
+
+  &-metric.co-fan-chart {
+    gap: 8px;
+    align-items: center;
+  }
+
+  &-metric {
+    .co-fan-chart-panel {
+      width: 132px;
+    }
+
+    .co-fan-chart-compares {
+      justify-content: center;
+      width: 100%;
+    }
+  }
+
+  &-tabs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 400px;
+    min-height: 25px;
+    margin-top: 24px;
+  }
+
+  &-chart-panel {
+    box-sizing: border-box;
+    width: 400px;
+    height: 211px;
+    padding: 0;
+    margin-top: 16px;
+  }
+
+  &-chart {
+    width: 100%;
+    height: 100%;
+
+    .co-3d-bar-chart-header {
+      align-items: center;
+      min-height: 20px;
+      margin-bottom: 8px;
+    }
+
+    .co-3d-bar-chart-chart {
+      min-height: 183px;
+    }
+
+    .co-3d-bar-chart-y-axis-name {
+      min-width: 32px;
+      padding-top: 0;
+    }
+
+    .co-3d-bar-chart-legend {
+      gap: 16px;
+      padding-right: 1px;
+    }
+
+    .co-3d-bar-chart-legend-item {
+      gap: 4px;
+    }
+
+    .co-3d-bar-chart-legend-text {
+      color: rgba(255, 255, 255, 0.7);
+      letter-spacing: 0;
+    }
+  }
+
+  &-payment-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 400px;
+    margin-top: 17px;
+  }
+
+  &-payment-chart-panel {
+    box-sizing: border-box;
+    width: 400px;
+    height: 130px;
+    padding: 0;
+  }
+
+  &-payment-chart-content {
+    display: flex;
+    align-items: center;
+    width: 377px;
+    height: 130px;
+    margin-left: 10px;
+    padding: 16.76px 263.689px 16.689px 16.689px;
+    box-sizing: border-box;
+  }
+
+  &-channel-chart.co-pie-chart {
+    gap: 19px;
+
+    .co-pie-chart-chart {
+      flex: 0 0 130px;
+    }
+
+    .co-pie-chart-center {
+      width: 53px;
+    }
+
+    .co-pie-chart-total-label.ui-text {
+      color: rgba(255, 255, 255, 0.92);
+    }
+  }
+
+  &-payment-trend-panel {
+    box-sizing: border-box;
+    width: 400px;
+    height: 211px;
+    padding: 0;
+  }
+
+  &-payment-trend-more-bar {
+    width: 100%;
+    height: 100%;
+
+    .co-more-bar-chart-header {
+      align-items: center;
+      min-height: 20px;
+    }
+
+    .co-more-bar-chart-y-axis-name {
+      min-width: 24px;
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 12px;
+      line-height: 20px;
+      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    }
+
+    .co-more-bar-chart-chart {
+      min-height: 183px;
+    }
+  }
+
+  &-payment-trend-chart {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+  }
+
+  &-payment-trend-header {
+    display: flex;
+    align-items: center;
+    min-height: 20px;
+    margin-bottom: 8px;
+  }
+
+  &-payment-trend-y-axis {
+    min-width: 24px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+    line-height: 20px;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+  }
+
+  &-payment-trend-body {
+    display: flex;
+    flex: 1 1 auto;
+    min-height: 0;
+  }
+
+  &-payment-trend-axis {
+    display: flex;
+    flex: 0 0 30px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 4px 6px 20px 0;
+    box-sizing: border-box;
+  }
+
+  &-payment-trend-axis-label {
+    color: #fff;
+    font-size: 12px;
+    line-height: 12px;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+  }
+
+  &-payment-trend-plot {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-bottom: 20px;
+  }
+
+  &-payment-trend-grid-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 0;
+    border-top: 1px dashed rgba(255, 255, 255, 0.25);
+
+    &:nth-child(1) {
+      top: 0;
+    }
+
+    &:nth-child(2) {
+      top: 25%;
+    }
+
+    &:nth-child(3) {
+      top: 50%;
+    }
+
+    &:nth-child(4) {
+      top: 75%;
+    }
+
+    &:nth-child(5) {
+      top: 100%;
+    }
+  }
+
+  &-payment-trend-groups {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 8px;
+    height: 100%;
+  }
+
+  &-payment-trend-group {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    min-width: 0;
+    height: 100%;
+  }
+
+  &-payment-trend-bars {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    height: 100%;
+  }
+
+  &-payment-trend-bar-wrap {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 12px;
+    height: 100%;
+  }
+
+  &-payment-trend-bar {
+    width: 12px;
+    min-height: 2px;
+    border-radius: 6px 6px 0 0;
+    background: linear-gradient(
+      180deg,
+      #b4dcff 0%,
+      var(--bar-color) 16%,
+      transparent 100%
+    );
+    opacity: 0.8;
+  }
+
+  &-payment-trend-x-label {
+    margin-top: 8px;
+    color: #fff;
+    font-size: 12px;
+    line-height: 12px;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+  }
+
+  &-insight {
+    width: 400px;
+    min-height: 132px;
+    height: 132px !important;
+    margin-top: 17px;
+  }
+
+  &-insight-body {
+    display: flex;
+    align-items: flex-start;
+    box-sizing: border-box;
+    min-height: 132px;
+    padding: 44px 20px 26px 27px;
+  }
+
+  &-insight-body-empty {
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  &-insight-empty-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 132px;
+  }
+
+  &-insight-empty.co-my-empty {
+    .co-my-empty-imgIcon {
+      width: 120px;
+    }
+
+    .co-my-empty-text {
+      margin-top: 4px;
+    }
+  }
+
+  &-insight-text {
+    display: block;
+    margin: 0;
+    width: 353px;
+    min-height: 62.381px;
+    color: #4eeef5;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0;
+    white-space: normal;
+    word-break: break-word;
+    overflow: visible;
+
+    .co-info-card-num {
+      font-family: 'D-DIN Exp', Barlow, DINPro, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+  }
+}

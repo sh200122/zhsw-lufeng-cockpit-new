@@ -1,0 +1,25 @@
+{
+  "name": "pnpm-workspcce",
+  "version": "1.0.0",
+  "private": true,
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": "==18",
+    "pnpm": ">=10"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm -r run dev",
+    "build": "pnpm -r run build",
+    "start:cockpit": "pnpm -F ./apps/cockpit run dev",
+    "start:ui": "pnpm -F ./packages/ui run dev",
+    "start:co": "pnpm -F ./packages/co run dev",
+    "start:se": "pnpm -F ./packages/se run dev",
+    "build:cockpit": "pnpm -F ./apps/cockpit run build1",
+    "build:packages": "pnpm -F ./packages/ui run build && pnpm -F ./packages/co run build && pnpm -F ./packages/se run build"
+  }
+}

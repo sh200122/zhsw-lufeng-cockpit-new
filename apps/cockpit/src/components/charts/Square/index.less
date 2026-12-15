@@ -1,0 +1,57 @@
+@borderWidth: 1px;
+@borderColor: #12d0ff;
+.square {
+  display: inline-block;
+
+  .line {
+    position: absolute;
+    width: 100%;
+    height: @borderWidth;
+    background: linear-gradient(90deg, #03090f, #365c81, @borderColor, #365c81, #091523);
+  }
+  .line1 {
+    top: 0;
+  }
+  .line2 {
+    bottom: 0;
+  }
+
+  .AngleBorder {
+    position: absolute;
+  }
+  .AngleBorder1 {
+    top: 0;
+    left: 0;
+    border-top: @borderWidth solid @borderColor;
+    border-left: @borderWidth solid @borderColor;
+  }
+  .AngleBorder2 {
+    top: 0;
+    right: 0;
+    border-top: @borderWidth solid @borderColor;
+    border-right: @borderWidth solid @borderColor;
+  }
+  .AngleBorder3 {
+    bottom: 0;
+    left: 0;
+    border-bottom: @borderWidth solid @borderColor;
+    border-left: @borderWidth solid @borderColor;
+  }
+  .AngleBorder4 {
+    right: 0;
+    bottom: 0;
+    border-right: @borderWidth solid @borderColor;
+    border-bottom: @borderWidth solid @borderColor;
+  }
+  .value {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    font-weight: bold;
+    font-size: 18px;
+    & > span {
+      display: inline-block;
+    }
+  }
+}

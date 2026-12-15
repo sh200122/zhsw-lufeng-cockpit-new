@@ -1,0 +1,224 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-business-performance {
+  width: 400px;
+
+  &-content {
+    padding-top: 16px;
+  }
+
+  &-metrics {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  &-metric-item {
+    width: 197px;
+    height: 64px;
+    min-width: 0;
+    flex-shrink: 0;
+
+    .co-factor-circle-wave {
+      width: 100%;
+      height: 64px;
+    }
+
+    .co-factor-circle-wave-left {
+      flex-shrink: 0;
+    }
+
+    .co-factor-circle-wave-content {
+      margin-left: 0;
+      padding-top: 2px;
+      gap: 5px;
+    }
+
+    .co-factor-circle-wave-label-wrap-with-bg {
+      width: 129px;
+      height: 36px;
+      margin-left: 4px;
+    }
+
+    .co-factor-circle-wave-label.ui-text {
+      font-size: 14px;
+      line-height: 14px;
+      letter-spacing: 0.1094px;
+    }
+
+    .co-factor-circle-wave-value {
+      gap: 4px;
+      margin-left: 25px;
+    }
+
+    .co-factor-circle-wave-unit.ui-text {
+      font-size: 12px;
+      line-height: 12px;
+      letter-spacing: 0.6px;
+    }
+  }
+
+  &-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+
+  &-compare {
+    position: relative;
+    width: 180px;
+    height: 38px;
+    overflow: hidden;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  &-compare-bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.4;
+    background: linear-gradient(90deg, rgba(255, 90, 90, 0.3) 0%, rgba(255, 90, 90, 0) 100%);
+    pointer-events: none;
+  }
+
+  &-compare-green &-compare-bg {
+    background: linear-gradient(90deg, rgba(13, 230, 110, 0.3) 0%, rgba(13, 230, 110, 0) 100%);
+  }
+
+  &-compare-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 7px 20px;
+    box-sizing: border-box;
+  }
+
+  &-compare-empty {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &-compare-placeholder-side {
+    display: flex;
+    align-items: baseline;
+    gap: 2px;
+  }
+
+  &-compare-placeholder {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: 0.1563px;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(0deg, #ff4d4d 0.29%, #ffffff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-compare-placeholder-unit {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'ShiShangZhongHeiJianTi', 'PingFang SC',
+      'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(0deg, #ff4d4d 0.29%, #ffffff 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-compare-green &-compare-placeholder,
+  &-compare-green &-compare-placeholder-unit {
+    background-image: linear-gradient(-0.35deg, #0de66e 0.67%, #ffffff 82.08%);
+  }
+
+  &-compare-info.co-tong-huan-info {
+    width: 100%;
+  }
+
+  &-compare-info .co-tong-huan-info-item-value {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  &-compare-info .co-tong-huan-info-value.ui-text {
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.1563px;
+  }
+
+  &-stability {
+    position: relative;
+    width: 197px;
+    height: 38px;
+    overflow: hidden;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  &-stability-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 138, 255, 0.2) 0%, rgba(0, 138, 255, 0) 100%);
+    pointer-events: none;
+  }
+
+  &-stability-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    height: 100%;
+    padding: 7px 30px;
+    box-sizing: border-box;
+    white-space: nowrap;
+  }
+
+  &-stability-prefix,
+  &-stability-unit {
+    padding: 0;
+    margin-top: 8px;
+    font-family: 'Alibaba PuHuiTi 3.0', 'ShiShangZhongHeiJianTi', 'PingFang SC',
+      'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 12px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(0.39deg, #099ffa 1.46%, #ffffff 79.45%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-stability-value {
+    padding: 0;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(1.19deg, #099ffa 1.46%, #ffffff 79.45%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+}

@@ -1,0 +1,49 @@
+.co-factor {
+
+
+  &-value {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(0deg, #099FFA 0.09765625%, #FFFFFF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  &-num {
+    font-family: Barlow;
+    font-weight: bold;
+    font-size: 24px;
+  }
+
+  &-unit {
+    margin-left: 7px;
+    margin-top: 7px;
+    font-family: "Alibaba PuHuiTi 3.0";
+    font-weight: normal;
+    font-size: 12px;
+  }
+
+  &.red {
+    .co-factor-value {
+      filter: hue-rotate(145deg);
+    }
+  }
+
+  &.green {
+    .co-factor-value {
+      filter: hue-rotate(300deg);
+    }
+  }
+
+  &.yellow {
+    .co-factor-value {
+      filter: hue-rotate(210deg)saturate(150%)
+    }
+  }
+
+  &.orange {
+    .co-factor-value {
+      filter: hue-rotate(180deg);
+    }
+  }
+}

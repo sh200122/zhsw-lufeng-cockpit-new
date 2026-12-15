@@ -1,0 +1,61 @@
+/** 数据总览驾驶舱 - 中部主视觉静态配置（Figma 198:16440） */
+export const dataAssetCenter = {
+  applicationTitle: '智慧水务智能化应用',
+  cloudPlatform: '常规云平台',
+  aiEmpower: 'AI赋能',
+  leftModules: [
+    { size: 'medium', x: 182, y: 116, lines: ['DMA', '漏', '损', '识', '别'] },
+    { size: 'large', x: 250, y: 86, lines: ['智', '慧', '营', '销', '管', '理'] },
+    { size: 'medium', x: 318, y: 116, lines: ['智', '能', '化', '水', '厂'] },
+    { size: 'small', x: 386, y: 86, lines: ['管', '网', 'GIS'] },
+    { size: 'large', x: 454, y: 116, lines: ['巡', '检', '维', '修', '工', '单'] },
+  ],
+  rightModules: [
+    { size: 'large', x: 763, y: 116, lines: ['物', '资', '管', '理', '平', '台'] },
+    { size: 'large', x: 831, y: 86, lines: ['工', '程', '管', '理', '系', '统'] },
+    { size: 'large', x: 899, y: 116, lines: ['智', '能', '加', '药', '管', '理'] },
+    { size: 'large', x: 967, y: 86, lines: ['分', '区', '计', '量', '分', '析'] },
+    { size: 'large', x: 1035, y: 116, lines: ['管', '网', '压', '力', '监', '测'] },
+  ],
+  cloudPlatformTab: { x: 554, y: 114 },
+  centerOrb: { x: 569, y: 125, width: 131, height: 131 },
+  centerVisualBg: { x: -30, y: 63, width: 1320, height: 508 },
+  centerCircleBg: { x: 460, y: 142, width: 336, height: 118 },
+  aiSection: { x: 27, y: 210, width: 1215, height: 292 },
+  aiEmpowerTab: { x: 554, y: 379 },
+  aiCenter: {
+    x: 528,
+    y: 48,
+    width: 157,
+    height: 134,
+    orb: { x: 18, y: 10, width: 118, height: 117 },
+  },
+  aiArrow: { x: 537, y: 0, width: 141, height: 72 },
+  aiCalmBg: { x: 0, y: 86, width: 1215, height: 196 },
+  aiBottomWave: { width: 1215, height: 350 },
+  aiModules: [
+    { label: '生产助手', x: 197, y: 61 },
+    { label: '漏损专家', x: 358, y: 90 },
+    { label: '用户专家', x: 726, y: 90 },
+    { label: 'AI智能体', x: 903, y: 61 },
+  ],
+  themeLibraryTitle: '智慧水务主题库',
+  themeSection: { x: 118, y: 428, width: 1008, height: 212 },
+  themeScrollBg: { x: 0, y: 58, width: 1009, height: 154 },
+  themeLeft: { x: 196, y: 10, width: 143, height: 155 },
+  themeRight: { x: 669, y: 10, width: 143, height: 155 },
+  themeDiagram: { x: 299, y: 44, width: 410, height: 112 },
+  themeTitle: { y: 9 },
+  themeLeftStats: [
+    { label: '水厂生产数据', field: 'indicator_basic_scscsj', unit: 't', x: 43, y: 74 },
+    { label: '输配水质数据', field: 'indicator_basic_spszsj', unit: 't', x: 167, y: 42 },
+    { label: '管网感知数据', field: 'indicator_basic_gwgzsj', unit: 't', x: 167, y: 105 },
+  ],
+  themeRightStats: [
+    { label: '地下空间管网', field: 'indicator_basic_dxkjgw', unit: 'km', x: 748, y: 42 },
+    { label: '用水数据用户', field: 'indicator_basic_ysssyh', unit: '户', x: 748, y: 106 },
+    { label: '智能分析', field: 'indicator_basic_znfx', unit: '次', x: 872, y: 74 },
+  ],
+};
+
+export default dataAssetCenter;

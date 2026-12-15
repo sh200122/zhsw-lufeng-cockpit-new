@@ -1,0 +1,32 @@
+.co-factor-progress {
+  display: flex;
+  align-items: center;
+
+  &-left {
+    margin-right: 15px;
+    text-align: center;
+    position: relative;
+
+    &-icon {
+      position: absolute;
+      top: 5px;
+      left: 5px
+    }
+  }
+
+  &.red {
+    filter: hue-rotate(145deg);
+  }
+
+  &.green {
+    filter: hue-rotate(300deg);
+  }
+
+  &.yellow {
+    filter: hue-rotate(210deg) saturate(150%)
+  }
+
+  &.orange {
+    filter: hue-rotate(180deg);
+  }
+}

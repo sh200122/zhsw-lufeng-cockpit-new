@@ -1,0 +1,347 @@
+@import '../styles/fonts.less';
+
+.co-pipe-network-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 400px;
+  height: 96px;
+  overflow: hidden;
+
+  &-card-bg {
+    position: absolute;
+    inset: 0;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-corner {
+    position: absolute;
+    z-index: 2;
+    background: #3296fa;
+    pointer-events: none;
+  }
+
+  &-corner-tl-h {
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 2px;
+  }
+
+  &-corner-tl-v {
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 10px;
+  }
+
+  &-corner-br-h {
+    right: 0;
+    bottom: 0;
+    width: 10px;
+    height: 2px;
+  }
+
+  &-corner-br-v {
+    right: 0;
+    bottom: 0;
+    width: 2px;
+    height: 10px;
+  }
+
+  &-header-glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 330px;
+    height: 30px;
+    background: linear-gradient(
+      90deg,
+      rgba(50, 150, 250, 0.2) 0%,
+      rgba(50, 150, 250, 0) 100%
+    );
+    pointer-events: none;
+  }
+
+  &-status {
+    position: absolute;
+    top: 2px;
+    right: 10px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px;
+    height: 26px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    overflow: hidden;
+    isolation: isolate;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      padding: 1px;
+      border-radius: inherit;
+      pointer-events: none;
+      background: var(--co-pipe-network-card-status-border);
+      -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+    }
+  }
+
+  &-status-with-dot {
+    justify-content: flex-start;
+    gap: 5px;
+    padding: 0 10px 0 8px;
+    width: auto;
+    min-width: 72px;
+  }
+
+  &-status-dot {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    width: 6px;
+    height: 6px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-status-text.ui-text {
+    position: relative;
+    z-index: 1;
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19.2px;
+    color: inherit;
+    white-space: nowrap;
+  }
+
+  &-incomplete &-status,
+  &-status-incomplete {
+    color: #ff4d4f;
+    --co-pipe-network-card-status-border: linear-gradient(
+      90deg,
+      rgba(255, 77, 79, 0) 0%,
+      #ff4d4f 100%
+    );
+    background: linear-gradient(
+      90deg,
+      rgba(255, 77, 79, 0) 0%,
+      rgba(255, 77, 79, 0.3) 100%
+    );
+  }
+
+  &-completed &-status,
+  &-status-completed {
+    color: #1fc678;
+    --co-pipe-network-card-status-border: linear-gradient(
+      90deg,
+      rgba(31, 198, 120, 0) 0%,
+      #1fc678 100%
+    );
+    background: linear-gradient(
+      90deg,
+      rgba(31, 198, 120, 0) 0%,
+      rgba(31, 198, 120, 0.3) 100%
+    );
+  }
+
+  &-level1 &-status,
+  &-status-level1 {
+    color: #ff4d4f;
+    --co-pipe-network-card-status-border: linear-gradient(
+      90deg,
+      rgba(255, 77, 79, 0) 0%,
+      #ff4d4f 100%
+    );
+    background: linear-gradient(
+      90deg,
+      rgba(255, 77, 79, 0) 0%,
+      rgba(255, 77, 79, 0.3) 100%
+    );
+  }
+
+  &-level2 &-status,
+  &-status-level2 {
+    color: #ff9822;
+    --co-pipe-network-card-status-border: linear-gradient(
+      90deg,
+      rgba(255, 128, 37, 0) 0%,
+      #ff8025 100%
+    );
+    background: linear-gradient(
+      90deg,
+      rgba(255, 128, 37, 0) 0%,
+      rgba(255, 128, 37, 0.3) 100%
+    );
+  }
+
+  &-level3 &-status,
+  &-status-level3 {
+    color: #ffcc00;
+    --co-pipe-network-card-status-border: linear-gradient(
+      90deg,
+      rgba(255, 177, 31, 0) 0%,
+      #ffb11f 100%
+    );
+    background: linear-gradient(
+      90deg,
+      rgba(255, 177, 31, 0) 0%,
+      rgba(255, 177, 31, 0.3) 100%
+    );
+  }
+
+  &-time.ui-text {
+    position: absolute;
+    top: 4px;
+    left: 11px;
+    z-index: 3;
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-body {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    top: 38px;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  &-row {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    font-size: 14px;
+    line-height: normal;
+    white-space: nowrap;
+  }
+
+  &-label {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    color: #2facff;
+  }
+
+  &-label-text,
+  &-label-colon {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  &-value.ui-text {
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: normal;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(180deg, #ffffff 0%, #099ffa 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &-value-code.ui-text,
+  &-value-time.ui-text {
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: 700;
+  }
+
+  &-level {
+    .co-pipe-network-card-body {
+      top: 40px;
+      gap: 15px;
+    }
+  }
+
+  &-pipeline-title {
+    position: absolute;
+    top: 4px;
+    left: 12px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    font-size: 16px;
+    line-height: normal;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-pipeline-title.ui-text {
+    padding: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: normal;
+    color: #fff;
+  }
+
+  &-pipeline-prefix {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-weight: 400;
+  }
+
+  &-pipeline-name {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-weight: 500;
+  }
+
+  &-body-level {
+    left: 12px;
+    right: 12px;
+  }
+
+  &-level-row-split {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-width: 0;
+  }
+
+  &-level-row-split .co-pipe-network-card-row {
+    min-width: 0;
+  }
+}

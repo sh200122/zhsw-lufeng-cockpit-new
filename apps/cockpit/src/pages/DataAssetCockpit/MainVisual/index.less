@@ -1,0 +1,329 @@
+@import '@vtx/co/styles/fonts.less';
+
+.data-asset-main-visual {
+  position: relative;
+  width: 1268px;
+  height: 705px;
+  pointer-events: none;
+
+  &-center-visual-bg {
+    position: absolute;
+    z-index: 0;
+    object-fit: cover;
+    object-position: bottom;
+    mix-blend-mode: plus-lighter;
+    opacity: 0.7;
+    pointer-events: none;
+  }
+
+  &-center-circle-bg {
+    position: absolute;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 336px;
+      height: 118px;
+      object-fit: contain;
+    }
+  }
+
+  &-app-title.ui-text {
+    position: absolute;
+    left: 50%;
+    top: 77px;
+    transform: translateX(-50%);
+    z-index: 2;
+    font-family: 'ShiShangZhongHeiJianTi', sans-serif;
+    font-size: 21.532px;
+    line-height: normal;
+    white-space: nowrap;
+    padding: 0;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(0deg, #f6b428 0.207%, #ffffff 84.858%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-system-module {
+    position: absolute;
+    z-index: 2;
+    pointer-events: all;
+  }
+
+  &-cloud-title {
+    position: absolute;
+    z-index: 3;
+    pointer-events: all;
+  }
+
+  &-center-cloud {
+    position: absolute;
+    z-index: 2;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 131px;
+      height: 131px;
+      object-fit: cover;
+    }
+  }
+
+  &-ai {
+    position: absolute;
+    z-index: 1;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  &-ai-arrow {
+    position: absolute;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 141px;
+      height: 72px;
+      object-fit: cover;
+    }
+  }
+
+  &-ai-center {
+    position: absolute;
+    z-index: 4;
+    pointer-events: none;
+  }
+
+  &-ai-center-bg {
+    position: absolute;
+    left: -10px;
+    top: -10px;
+    width: 177px;
+    height: 154px;
+    pointer-events: none;
+    // z-index: 1;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 42px;
+      top: 34px;
+      width: 94px;
+      height: 94px;
+      border-radius: 50%;
+      background:
+        radial-gradient(
+          circle at 50% 52%,
+          rgba(5, 25, 55, 0.16) 0%,
+          rgba(5, 25, 55, 0.08) 30%,
+          rgba(5, 25, 55, 0) 52%
+        ),
+        radial-gradient(
+          ellipse 95% 72% at 50% 88%,
+          rgba(255, 255, 255, 0) 0%,
+          rgba(190, 240, 255, 0.08) 42%,
+          rgba(220, 250, 255, 0.26) 68%,
+          rgba(240, 252, 255, 0.38) 84%,
+          rgba(255, 255, 255, 0.16) 96%,
+          rgba(255, 255, 255, 0) 100%
+        ),
+        radial-gradient(
+          ellipse 90% 58% at 50% 18%,
+          rgba(5, 30, 60, 0.34) 0%,
+          rgba(5, 30, 60, 0.18) 50%,
+          rgba(5, 30, 60, 0) 100%
+        );
+      box-shadow:
+        inset 0 -14px 30px 4px rgba(255, 255, 255, 0.3),
+        inset 0 18px 26px 2px rgba(5, 25, 55, 0.24);
+      mix-blend-mode: plus-lighter;
+      pointer-events: none;
+    }
+  }
+
+  &-ai-center-bg-video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: plus-lighter;
+    pointer-events: none;
+    z-index: 4;
+  }
+
+  &-ai-center-orb {
+    position: absolute;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 118px;
+      height: 117px;
+      object-fit: cover;
+    }
+  }
+
+  &-ai-calm-bg {
+    position: absolute;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 196px;
+      object-fit: contain;
+    }
+  }
+
+  &-ai-bottom-wave {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -7px;
+    z-index: 2;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 350px;
+      object-fit: contain;
+      object-position: bottom center;
+    }
+  }
+
+  &-ai-module {
+    position: absolute;
+    z-index: 3;
+    pointer-events: all;
+  }
+
+  &-theme {
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  &-theme-scroll-bg,
+  &-theme-bg,
+  &-theme-left,
+  &-theme-right,
+  &-theme-diagram,
+  &-theme-diagram-vector,
+  &-theme-arrow {
+    position: absolute;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      object-fit: contain;
+    }
+  }
+
+  &-theme-scroll-bg {
+    z-index: 0;
+
+    .ui-image-img {
+      width: 1009px;
+      height: 154px;
+    }
+  }
+
+  &-theme-bg {
+    z-index: 1;
+
+    .ui-image-img {
+      width: 1009px;
+      height: 154px;
+    }
+  }
+
+  &-theme-left {
+    z-index: 2;
+
+    .ui-image-img {
+      width: 143px;
+      height: 155px;
+    }
+  }
+
+  &-theme-right {
+    z-index: 2;
+
+    .ui-image-img {
+      width: 143px;
+      height: 155px;
+    }
+  }
+
+  &-theme-diagram {
+    z-index: 3;
+
+    .ui-image-img {
+      width: 410px;
+      height: 112px;
+    }
+  }
+
+  &-theme-diagram-wrap {
+    position: absolute;
+    z-index: 3;
+    line-height: 0;
+    pointer-events: none;
+  }
+
+  &-theme-diagram-vector {
+    z-index: 4;
+
+    .ui-image-img {
+      width: 54px;
+      height: 41px;
+    }
+  }
+
+  &-theme-arrow {
+    z-index: 4;
+
+    .ui-image-img {
+      width: 26.05px;
+      height: 23.12px;
+      object-fit: contain;
+    }
+  }
+
+  &-theme-title.ui-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 4;
+    font-family: 'ShiShangZhongHeiJianTi', sans-serif;
+    font-size: 21.532px;
+    line-height: normal;
+    white-space: nowrap;
+    padding: 0;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(0deg, #f6b428 0.207%, #ffffff 84.858%);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-theme-stat {
+    position: absolute;
+    z-index: 5;
+    pointer-events: none;
+  }
+}

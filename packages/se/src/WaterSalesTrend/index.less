@@ -1,0 +1,246 @@
+@import '@vtx/co/styles/fonts.less';
+
+@water-sales-trend-width: 984px;
+@water-sales-trend-title-width: 979px;
+@water-sales-trend-title-height: 36px;
+@water-sales-trend-title-bg-left: 34px;
+@water-sales-trend-title-bg-top: 2px;
+@water-sales-trend-title-bg-width: 945px;
+@water-sales-trend-title-bg-height: 32px;
+@water-sales-trend-header-wave-left: 316.65px;
+@water-sales-trend-header-wave-top: -0.18px;
+@water-sales-trend-chart-height: 277px;
+
+.se-water-sales-trend.co-container {
+  width: 100%;
+  max-width: @water-sales-trend-width;
+  min-height: 329px;
+  box-sizing: border-box;
+  overflow: visible;
+
+  .co-container-header {
+    position: relative;
+    width: @water-sales-trend-title-width;
+    max-width: 100%;
+    height: @water-sales-trend-title-height;
+    margin-left: 0;
+  }
+
+  .co-container-header-bg {
+    position: absolute;
+    left: @water-sales-trend-title-bg-left;
+    top: @water-sales-trend-title-bg-top;
+    width: @water-sales-trend-title-bg-width !important;
+    max-width: calc(100% - @water-sales-trend-title-bg-left);
+    height: @water-sales-trend-title-bg-height !important;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 1px solid rgba(4, 180, 255, 0);
+    border-radius: 0 80px 80px 0;
+    background: linear-gradient(90deg, rgba(0, 132, 255, 0) 0%, rgba(42, 198, 255, 0.3) 100%);
+
+    .ui-image-img {
+      display: none;
+    }
+  }
+
+  .co-container-title-wave {
+    left: 20.67px;
+    top: 13px;
+  }
+
+  .co-container-header-wave {
+    left: 32.34%;
+    left: clamp(0px, 32.34%, @water-sales-trend-header-wave-left);
+    right: auto;
+    top: @water-sales-trend-header-wave-top;
+    width: 76.36px;
+    height: 39.94px;
+  }
+
+  .co-container-icon-wrap {
+    top: -1px;
+    width: 44px;
+    height: 36px;
+    overflow: visible;
+  }
+
+  .co-container-icon.ui-icon {
+    top: -6px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .co-container-title.ui-text {
+    position: relative;
+    top: 1px;
+    margin-top: 0;
+    margin-left: 8px;
+  }
+
+  .co-container-extra {
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    gap: 8px;
+    width: 210px;
+    max-width: 100%;
+
+  }
+
+  .co-container-body {
+    width: 100%;
+    height: @water-sales-trend-chart-height;
+    margin-top: 16px;
+    padding-left: 14px;
+    box-sizing: border-box;
+  }
+}
+
+.se-water-sales-trend {
+  &-chart {
+    width: 100%;
+    height: @water-sales-trend-chart-height;
+
+    --co-multi-bar-line-chart-axis-color: rgba(255, 255, 255, 0.7);
+    --co-multi-bar-line-chart-axis-opacity: 1;
+    --co-multi-bar-line-chart-legend-color: rgba(255, 255, 255, 0.82);
+  }
+
+  &-empty-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+    height: @water-sales-trend-chart-height;
+  }
+
+  &-range-picker.ui-date-range-picker {
+    flex: 0 1 auto;
+    width: 210px;
+    min-height: 24px;
+
+    @media (max-width: 420px) {
+      flex: 1 1 auto;
+      width: 100%;
+      min-width: 0;
+      min-height: 32px;
+    }
+
+    .ui-date-range-picker-field {
+      width: 100%;
+      max-width: 210px;
+      height: 24px;
+      min-height: 24px;
+      padding: 0;
+      background: transparent;
+
+      @media (max-width: 420px) {
+        max-width: 100%;
+        height: 32px;
+        min-height: 32px;
+      }
+
+      &:focus-visible {
+        outline: 1px solid rgba(42, 198, 255, 0.65);
+        outline-offset: 1px;
+        box-shadow: none;
+      }
+
+      @supports selector(:has(*)) {
+        &:focus-within {
+          outline: none;
+          box-shadow: none;
+        }
+
+        &:focus-visible,
+        &:has(:focus-visible) {
+          outline: 1px solid rgba(42, 198, 255, 0.65);
+          outline-offset: 1px;
+        }
+      }
+
+      @supports not selector(:has(*)) {
+        &:focus-within {
+          outline: 1px solid rgba(42, 198, 255, 0.65);
+          outline-offset: 1px;
+        }
+      }
+
+      .ui-date-range-picker-range-separator {
+        color: #fff;
+        font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+        font-size: 18px;
+        line-height: 24px;
+        letter-spacing: 0.8438px;
+      }
+
+      .ant-picker-input {
+        flex: 1 1 0 !important;
+        min-width: 0;
+
+        > input {
+          width: 100%;
+          min-width: 0;
+          text-align: right;
+        }
+      }
+
+      .ant-picker-range-separator {
+        width: 16px;
+      }
+
+      .ant-picker-suffix {
+        flex: 0 0 14px;
+        width: 14px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &::after {
+          display: block;
+          width: 0;
+          height: 0;
+          border-top: 4px solid rgba(255, 255, 255, 0.72);
+          border-right: 3px solid transparent;
+          border-left: 3px solid transparent;
+          content: '';
+        }
+      }
+
+      .ui-date-range-picker-arrow-icon {
+        display: none;
+      }
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .se-water-sales-trend.co-container {
+    overflow-x: hidden;
+    overflow-y: visible;
+
+    .co-container-header {
+      overflow-x: hidden;
+      overflow-y: visible;
+      box-sizing: border-box;
+      height: auto;
+      min-height: @water-sales-trend-title-height + 36px;
+      padding-bottom: 36px;
+    }
+
+    .co-container-extra {
+      position: relative;
+      right: auto;
+      top: auto;
+      transform: none;
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+      max-width: 100%;
+      margin-top: 8px;
+    }
+  }
+}

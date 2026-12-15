@@ -1,0 +1,66 @@
+.se-ai-moudle-info-panel {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #173253 0%, rgba(0, 61, 141, 0.28) 100%);
+  border-radius: 8px;
+
+  &-row,
+  &-row-split,
+  &-row-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  & > &-row {
+    display: block;
+    width: 100%;
+  }
+
+  & > &-row &-label,
+  & > &-row &-value {
+    display: inline;
+  }
+
+  &-row-split {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  &-row-right {
+    flex: 1 1 0;
+    justify-content: flex-start;
+    min-width: 0;
+  }
+
+  &-label {
+    flex-shrink: 0;
+    color: #84ceff;
+  }
+
+  &-value {
+    color: #fff;
+    word-break: break-all;
+  }
+
+  &-value-highlight {
+    background: linear-gradient(0deg, #ff4d4d 0.29%, #fff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  &-tip {
+    margin: 0 2px;
+    font-size: 14px;
+    color: #84ceff;
+    cursor: help;
+  }
+}

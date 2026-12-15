@@ -1,0 +1,214 @@
+@import '../styles/fonts.less';
+
+.co-factor-vertical-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 19px;
+
+  &-left {
+    flex-shrink: 0;
+    width: 32px;
+    height: 68px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &-icon-wrap {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+  }
+
+  &-icon-bg {
+    position: absolute;
+    inset: 0;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-icon-center {
+    position: absolute;
+    left: 50%;
+    top: 60%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%);
+    line-height: 0;
+    pointer-events: none;
+  }
+
+  &-icon.ui-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: top;
+    line-height: 0;
+
+    .ui-icon-img {
+      display: block;
+    }
+  }
+
+  &-track {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    min-height: 0;
+    margin-top: 4px;
+  }
+
+  &-track-line {
+    flex: 1;
+    width: 1px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-track-dot {
+    width: 8px;
+    height: 4px;
+    line-height: 0;
+    flex-shrink: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-content {
+    position: relative;
+    width: 120px;
+    height: 68px;
+    flex-shrink: 0;
+  }
+
+  &-label {
+    position: absolute;
+    left: 0;
+    top: 6px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-divider {
+    position: absolute;
+    left: 0;
+    top: 34px;
+    width: 156px;
+    height: 2px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-value-wrap {
+    position: absolute;
+    left: 0;
+    top: 44px;
+    width: 120px;
+    height: 24px;
+  }
+
+  &-value-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to left,
+      #3a78c3 7.857%,
+      rgba(18, 133, 190, 0) 100%
+    );
+    opacity: 0.3;
+    border-radius: 0 80px 80px 0;
+    pointer-events: none;
+  }
+
+  &-value {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    // justify-content: space-around;
+    gap: 4px;
+    height: 100%;
+    white-space: nowrap;
+  }
+
+  &-value-num {
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-weight: bold;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: 1;
+      vertical-align: bottom;
+      color: transparent;
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  &-unit.ui-text {
+    display: inline;
+    align-self: flex-end;
+    line-height: 1;
+    padding-bottom: 4px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-blue {
+    .co-factor-vertical-line-value-num {
+      font-size: 24px;
+      background: linear-gradient(0.643deg, #099ffa 1.46%, #ffffff 79.45%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .co-factor-vertical-line-unit.ui-text {
+      background-image: linear-gradient(0.989deg, #099ffa 1.46%, #ffffff 79.45%);
+    }
+  }
+}

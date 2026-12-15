@@ -1,0 +1,307 @@
+@import '../styles/fonts.less';
+
+.co-alarm-record-item {
+  position: relative;
+  box-sizing: border-box;
+  width: 390px;
+  height: 70px;
+  overflow: hidden;
+  cursor: default;
+
+  &-red {
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+    background: url('./assets/redBg.png') no-repeat center / 100% 100%;
+  }
+
+  &-yellow {
+    border-radius: 8px;
+    background: url('./assets/yellowBg.png') no-repeat center / 100% 100%;
+  }
+
+  &-blue {
+    border-radius: 6px;
+    border: 1px solid #9fd5ff;
+    box-shadow: 0 0 8px rgba(159, 213, 255, 0.35);
+    background: url('./assets/blueBg.png') no-repeat center / 100% 100%;
+  }
+
+  &-with-actions:hover,
+  &-with-actions:focus-within {
+    .co-alarm-record-item-message.ui-text {
+      right: 80px;
+    }
+
+    .co-alarm-record-item-actions-bg,
+    .co-alarm-record-item-actions {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+  }
+
+  &-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 29px;
+    z-index: 1;
+  }
+
+  &-header-bg {
+    position: absolute;
+    top: 0;
+    left: 1px;
+    width: 389px;
+    height: 28px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 92px;
+    height: 28px;
+  }
+
+  &-badge-bg1,
+  &-badge-bg2 {
+    position: absolute;
+    top: 0;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-badge-bg1 {
+    left: 0;
+    width: 88px;
+    height: 28px;
+    z-index: 2;
+  }
+
+  &-badge-bg2 {
+    left: 38px;
+    width: 54px;
+    height: 28px;
+    z-index: 1;
+  }
+
+  &-badge-text.ui-text {
+    position: absolute;
+    left: 12px;
+    top: 5px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 17px;
+    color: #f4f6f5;
+    padding: 0;
+    white-space: nowrap;
+    z-index: 3;
+  }
+
+  &-blue &-badge-text.ui-text,
+  &-blue &-monitor.ui-text,
+  &-blue &-message.ui-text {
+    color: #fff;
+  }
+
+  &-yellow &-badge-text.ui-text,
+  &-yellow &-monitor.ui-text,
+  &-yellow &-message.ui-text {
+    color: #fff;
+  }
+
+  &-monitor.ui-text {
+    position: absolute;
+    left: 96px;
+    top: 6px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 17px;
+    color: #f4f6f5;
+    padding: 0;
+    white-space: nowrap;
+    z-index: 1;
+  }
+
+  &-message.ui-text {
+    position: absolute;
+    left: 12px;
+    top: 41px;
+    right: 12px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 17px;
+    color: #f4f6f5;
+    padding: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    z-index: 1;
+  }
+
+  &-with-actions &-message.ui-text {
+    transition: right 0.2s ease;
+  }
+
+  &-actions-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 68px;
+    height: 70px;
+    background: rgba(69, 102, 142, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    z-index: 1;
+  }
+
+  &-red &-actions-bg {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  &-yellow &-actions-bg {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  &-blue &-actions-bg {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+  }
+
+  &-actions {
+    position: absolute;
+    top: 6px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    z-index: 2;
+  }
+}
+
+:global {
+  .ant-popconfirm.co-alarm-record-item-popconfirm,
+  .ant-popover.co-alarm-record-item-popconfirm,
+  .co-alarm-record-item-popconfirm {
+    --ant-tooltip-arrow-background-color: rgba(10, 43, 55, 0.95) !important;
+    min-width: 160px;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
+
+    > .ant-popover-arrow,
+    .ant-popover-arrow,
+    .co-alarm-record-item-popconfirm-arrow {
+      &::before {
+        background: rgba(10, 43, 55, 0.95) !important;
+      }
+
+      &::after {
+        box-shadow: none !important;
+      }
+
+      .ant-popover-arrow-content {
+        --ant-tooltip-arrow-background-color: rgba(10, 43, 55, 0.95) !important;
+        background: rgba(10, 43, 55, 0.95) !important;
+      }
+    }
+
+    .ant-popover-container,
+    .ant-popover-inner {
+      backdrop-filter: blur(10px);
+      background: linear-gradient(
+        186deg,
+        rgba(5, 82, 176, 0.19) 0%,
+        rgba(10, 43, 55, 0.63) 100%
+      ) !important;
+      box-shadow: inset 0 0 4px 0 rgba(105, 212, 255, 0.5) !important;
+      border-radius: 10px !important;
+      border: 1px solid rgba(10, 43, 55, 0) !important;
+    }
+
+    .ant-popover-inner {
+      padding: 0 !important;
+    }
+
+    .ant-popover-inner-content {
+      padding: 8px 10px 6px !important;
+    }
+
+    .ant-popconfirm-message,
+    .ant-popconfirm-title,
+    .ant-popconfirm-description,
+    .ant-popover-message {
+      color: #fff !important;
+      font-size: 16px;
+      line-height: 18px;
+      font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
+    }
+
+    .ant-popconfirm-message-icon {
+      color: #ffb84a !important;
+    }
+
+    .ant-popconfirm-buttons,
+    .ant-popover-buttons {
+      display: flex;
+      gap: 6px;
+      justify-content: flex-end;
+      margin-top: 8px;
+    }
+
+    .ant-popconfirm-buttons {
+      .ant-btn,
+      .co-alarm-record-item-popconfirm-ok,
+      .co-alarm-record-item-popconfirm-cancel {
+        min-width: 44px;
+        height: 24px;
+        padding: 0 10px;
+        font-size: 12px;
+        line-height: 22px;
+        box-shadow: none;
+      }
+
+      .ant-btn-default,
+      .ant-btn-variant-outlined,
+      .co-alarm-record-item-popconfirm-cancel {
+        color: #fff !important;
+        background: transparent !important;
+        border-color: rgba(105, 212, 255, 0.5) !important;
+        font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
+      }
+
+      .ant-btn-primary,
+      .ant-btn-color-primary,
+      .co-alarm-record-item-popconfirm-ok {
+        color: #fff !important;
+        background: #3783d5 !important;
+        border-color: #3783d5 !important;
+        font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
+      }
+    }
+  }
+}

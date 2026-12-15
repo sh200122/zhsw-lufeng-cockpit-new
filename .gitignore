@@ -1,0 +1,49 @@
+# production
+/packages/*/dist
+/packages/*/docs-dist
+.swc
+.traeignore
+# dependencies
+/node_modules
+/packages/*/node_modules
+/apps/*/node_modules
+/npm-debug.log*
+/packages/*/yarn-error.log
+/packages/*/yarn.lock
+/package-lock.json
+/pnpm-lock.yaml
+
+/packages/*/.dumi/tmp
+*.zip
+kanbanbi
+kanbanbi.zip
+# svn
+.svn
+.history
+# misc
+.DS_Store
+
+# umi
+/config/config.local.ts
+/.umirc.local.ts
+/apps/*/src/.umi
+/apps/*/dist
+/apps/*/src/.umi-production
+/apps/*/src/.umi-test
+/.env.local
+/apps/*/playwright-tests
+
+# idea
+.idea
+.vscode
+.codex
+
+.pw-temp
+.npm-cache
+.playwright-mcp
+.env.local
+.gstack/
+
+# local pnpm tooling / store (do not commit)
+.pnpm-store/
+.tools/

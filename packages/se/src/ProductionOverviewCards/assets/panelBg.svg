@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 187 229" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Subtract">
+<mask id="path-1-inside-1_530_7724" fill="white">
+<path d="M187 5V224L182 229H5L0 224V5L5 0H182L187 5Z"/>
+</mask>
+<path d="M187 5V224L182 229H5L0 224V5L5 0H182L187 5Z" fill="url(#paint0_linear_530_7724)"/>
+<path d="M187 5H188V4.58579L187.707 4.29289L187 5ZM187 224L187.707 224.707L188 224.414V224H187ZM182 229V230H182.414L182.707 229.707L182 229ZM5 229L4.29289 229.707L4.58579 230H5V229ZM0 224H-1V224.414L-0.707107 224.707L0 224ZM0 5L-0.707107 4.29289L-1 4.58579V5H0ZM5 0V-1H4.58579L4.29289 -0.707107L5 0ZM182 0L182.707 -0.707107L182.414 -1H182V0ZM187 5H186V224H187H188V5H187ZM187 224L186.293 223.293L181.293 228.293L182 229L182.707 229.707L187.707 224.707L187 224ZM182 229V228H5V229V230H182V229ZM5 229L5.70711 228.293L0.707107 223.293L0 224L-0.707107 224.707L4.29289 229.707L5 229ZM0 224H1V5H0H-1V224H0ZM0 5L0.707107 5.70711L5.70711 0.707107L5 0L4.29289 -0.707107L-0.707107 4.29289L0 5ZM5 0V1H182V0V-1H5V0ZM182 0L181.293 0.707107L186.293 5.70711L187 5L187.707 4.29289L182.707 -0.707107L182 0Z" fill="url(#paint1_linear_530_7724)" mask="url(#path-1-inside-1_530_7724)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_530_7724" x1="93.5031" y1="237.545" x2="93.5031" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#004282" stop-opacity="0"/>
+<stop offset="1" stop-color="#004282" stop-opacity="0.5"/>
+</linearGradient>
+<linearGradient id="paint1_linear_530_7724" x1="93.5031" y1="237.545" x2="93.5031" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3FA9F5"/>
+<stop offset="0.1" stop-color="#3FA9F5" stop-opacity="0.81"/>
+<stop offset="0.32" stop-color="#3FA9F5" stop-opacity="0.4761"/>
+<stop offset="0.53" stop-color="#3FA9F5" stop-opacity="0.2704"/>
+<stop offset="0.72" stop-color="#3FA9F5" stop-opacity="0.16"/>
+<stop offset="0.88" stop-color="#3FA9F5" stop-opacity="0.1089"/>
+<stop offset="1" stop-color="#3FA9F5" stop-opacity="0.3"/>
+</linearGradient>
+</defs>
+</svg>

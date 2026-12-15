@@ -1,0 +1,229 @@
+@font-face {
+  font-family: 'D-DINExp-Bold';
+  src: url('../../public/resource/fonts/D-DINExp-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.ui-date-picker-mode-popup.ant-select-dropdown {
+  transform: translateY(calc(-100% - 8px)) !important;
+  transform-origin: bottom left !important;
+}
+
+.se-overview-water-volume {
+  align-self: flex-start;
+  width: 400px;
+  height: auto;
+
+  &-container.co-container {
+    width: 400px;
+    height: auto;
+
+    .co-container-header {
+      height: 36px;
+    }
+
+    .co-container-header-bg {
+      width: 400px;
+      height: 36px;
+    }
+
+    .co-container-header-main {
+      height: 36px;
+    }
+
+    .co-container-title.ui-text {
+      margin-left: 8px;
+      font-size: 20px;
+      line-height: 20px;
+    }
+
+    .co-container-body {
+      padding: 0;
+      margin-top: 22px;
+    }
+  }
+
+  &-metrics {
+    position: relative;
+    width: 400px;
+    height: 227px;
+    margin-top: 0;
+  }
+
+  &-metrics-bg {
+    position: absolute;
+    left: 8px;
+    top: 11px;
+    width: 384px;
+    height: 216px;
+    z-index: 1;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-metric {
+    position: absolute;
+    width: 72px;
+    text-align: left;
+    z-index: 2;
+  }
+
+  &-metric-top {
+  }
+
+  &-metric-left {
+  }
+
+  &-metric-right {
+  }
+
+  &-metric-bottom {
+  }
+
+  &-metric-value.ui-text {
+    position: absolute;
+    display: block;
+    padding: 0;
+    font-family: 'D-DINExp-Bold', 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 24px;
+    line-height: 23.084px;
+    font-weight: 700;
+    letter-spacing: 0;
+    background-image: linear-gradient(180deg, #ffffff 0%, #0dfdf1 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    text-align: center;
+    white-space: nowrap;
+    transform: translateX(-50%);
+  }
+
+  &-metric-text {
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    width: 72px;
+  }
+
+  &-metric-title.ui-text,
+  &-metric-unit.ui-text {
+    position: absolute;
+    display: block;
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    letter-spacing: 0.4375px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(54, 214, 255, 0.18);
+    white-space: nowrap;
+  }
+
+  &-metric-title.ui-text {
+    margin-top: 2px;
+  }
+
+  &-trend-chart {
+    width: 400px;
+    height: 144px;
+    margin-top: 0;
+  }
+
+  &-chart-empty.co-my-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 144px;
+    transform: scale(0.9);
+    transform-origin: center;
+  }
+
+  &-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 399px;
+    height: 28px;
+    margin-top: 12px;
+  }
+
+  &-tabs.ui-tabs {
+    width: 177px;
+    height: 28px;
+
+    .ui-tabs-item {
+      padding: 0 8px;
+    }
+
+    .ui-tabs-text {
+      font-size: 14px;
+      line-height: 14px;
+    }
+  }
+
+  &-board {
+    width: 400px;
+    height: 144px;
+    margin-top: 12px;
+  }
+
+  &-board-main {
+    width: 400px;
+    height: 144px;
+  }
+
+  &-line-chart.co-more-line-chart,
+  &-bar-chart.co-bar-chart {
+    width: 400px;
+    height: 144px;
+
+    .co-more-line-chart-header,
+    .co-bar-chart-header {
+      min-height: 28px;
+      padding: 0;
+    }
+
+    .co-more-line-chart-y-axis-name,
+    .co-bar-chart-y-axis-name {
+      font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 12px;
+      line-height: 12px;
+      color: #ffffff;
+    }
+
+    .co-more-line-chart-legend,
+    .co-bar-chart-legend {
+      gap: 16px;
+      padding-right: 0;
+    }
+
+    .co-more-line-chart-legend-item,
+    .co-bar-chart-legend-item {
+      gap: 6px;
+      padding: 0;
+    }
+
+    .co-more-line-chart-legend-text,
+    .co-bar-chart-legend-text {
+      font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 14px;
+      line-height: 14px;
+      color: #ffffff;
+    }
+  }
+
+  &-bar-chart.co-bar-chart {
+    padding-top: 0;
+  }
+}

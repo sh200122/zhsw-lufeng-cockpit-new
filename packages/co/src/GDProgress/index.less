@@ -1,0 +1,93 @@
+@import '../styles/fonts.less';
+
+.co-gd-progress {
+  position: relative;
+  box-sizing: border-box;
+  width: 382px;
+
+  &-rows {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &-row {
+    display: flex;
+    align-items: center;
+    min-height: 24px;
+  }
+
+  &-meta {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  &-badge {
+    position: relative;
+    flex-shrink: 0;
+    width: 20px;
+    height: 24px;
+  }
+
+  &-badge-bg {
+    position: absolute;
+    inset: 0;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-badge-text.ui-text {
+    position: absolute;
+    left: 50%;
+    top: 2px;
+    transform: translateX(-50%);
+    padding: 0;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: normal;
+    color: #fff;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+    white-space: nowrap;
+  }
+
+  &-label.ui-text {
+    margin-left: 7px;
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: normal;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-bar-area {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    min-width: 0;
+  }
+
+  &-bar {
+    height: 12px;
+    flex-shrink: 0;
+  }
+
+  &-value.ui-text {
+    flex-shrink: 0;
+    margin-left: 4px;
+    padding: 0;
+    font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    color: #fff;
+    white-space: nowrap;
+  }
+}

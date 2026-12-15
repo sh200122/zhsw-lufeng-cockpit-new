@@ -1,0 +1,229 @@
+.ui-tree-select.ant-select,
+.ui-tree-select.ant-tree-select,
+.ui-tree-select.ant-select-single,
+.ui-tree-select.ant-tree-select.ant-select,
+.ui-tree-select.ant-tree-select.ant-select-single {
+  display: inline-flex !important;
+  min-width: 0;
+  background: rgba(16, 43, 72, 0.5) !important;
+  box-shadow: inset 0 0 16px 0 rgba(91, 173, 255, 0.8) !important;
+  border: 2px solid #2372dc !important;
+  border-radius: 8px !important;
+
+  .ant-select-selector,
+  &.ant-select-outlined .ant-select-selector,
+  &.ant-select-outlined:not(.ant-select-customize-input) .ant-select-selector,
+  &.ant-select-borderless .ant-select-selector {
+    display: flex !important;
+    height: var(--ui-tree-select-height, 56px) !important;
+    padding: 0 var(--ui-tree-select-padding-right, 48px) 0 var(--ui-tree-select-padding-left, 16px) !important;
+    align-items: center !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 8px !important;
+  }
+
+  .ant-select-selection-wrap {
+    display: flex !important;
+    width: 100%;
+    height: 100%;
+    align-items: center !important;
+  }
+
+  .ant-select-selection-search {
+    inset-inline-start: var(--ui-tree-select-padding-left, 16px) !important;
+    inset-inline-end: var(--ui-tree-select-padding-right, 48px) !important;
+  }
+
+  .ant-select-selection-search-input,
+  .ant-select-selection-item-content,
+  .ant-select-selection-placeholder,
+  .ant-select-selection-item,
+  .ant-select-selection-item *,
+  .ant-select-selection-item-content *,
+  .ant-select-selection-overflow,
+  .ant-select-selection-overflow * {
+    display: flex !important;
+    height: 100% !important;
+    align-items: center !important;
+    font-size: var(--ui-tree-select-font-size, 16px) !important;
+    line-height: 1 !important;
+    color: #fff !important;
+    white-space: nowrap !important;
+    -webkit-text-fill-color: #fff !important;
+    opacity: 1 !important;
+  }
+
+  .ant-select-selector,
+  .ant-select-selector *,
+  .ant-select-selection-item,
+  .ant-select-selection-item *,
+  .ant-select-selection-item-content,
+  .ant-select-selection-item-content * {
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+    opacity: 1 !important;
+  }
+
+  .ant-select-selection-search-input {
+    color: #fff !important;
+    caret-color: #fff;
+  }
+
+  .ant-select-selection-placeholder {
+    color: rgba(255, 255, 255, 0.65) !important;
+  }
+
+  .ant-select-arrow {
+    top: 50% !important;
+    right: var(--ui-tree-select-arrow-right, 16px) !important;
+    display: flex !important;
+    height: 16px !important;
+    width: 16px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 16px !important;
+    color: #fff !important;
+    background: transparent !important;
+    transform: translateY(-50%) !important;
+  }
+
+  .ui-tree-select-arrow-icon {
+    display: block;
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transform: rotate(90deg);
+  }
+
+  .ant-select-clear {
+    top: 50% !important;
+    right: 27px !important;
+    font-size: var(--ui-tree-select-font-size, 16px) !important;
+    color: #fff !important;
+    background: rgba(16, 43, 72, 0.5) !important;
+    transform: translateY(-50%) !important;
+  }
+}
+
+.ui-tree-select-dropdown {
+  padding: 8px;
+  overflow: auto;
+  background: transparent;
+  border-radius: 8px;
+
+  .ant-select-tree-list,
+  .ant-select-tree-list-holder {
+    padding: 8px;
+    overflow: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+  }
+
+  .ant-select-tree {
+    padding: 8px;
+    font-size: var(--ui-tree-select-font-size, 16px);
+    color: #fff !important;
+    white-space: nowrap;
+    background: rgba(5, 34, 66, 1);
+    box-shadow: inset 0 0 8px 0 #4fd4ff;
+    border-radius: 8px;
+  }
+
+  .ant-select-tree-title,
+  .ant-select-tree-node-content-wrapper {
+    font-size: var(--ui-tree-select-font-size, 16px) !important;
+    line-height: 24px !important;
+    color: #fff !important;
+    -webkit-text-fill-color: #fff !important;
+  }
+
+  .ant-select-tree-node-content-wrapper {
+    display: inline-flex !important;
+    min-height: 34px !important;
+    padding: 4px 8px !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    border: 2px solid transparent !important;
+    border-radius: 8px !important;
+  }
+
+  .ant-select-empty,
+  .ant-select-item-empty {
+    width: 100%;
+    height: 210px;
+    padding: 8px;
+    background: rgba(5, 34, 66, 0.8);
+    box-shadow:
+      inset 0 0 8px 0 #4fd4ff,
+      inset 0 0 16px 0 rgba(91, 173, 255, 0.8);
+    border-radius: 8px;
+
+    .ant-empty,
+    .ant-empty-normal,
+    .ant-empty-small {
+      margin-top: 70px;
+      color: #fff;
+    }
+
+    .ant-empty-description {
+      display: none;
+    }
+  }
+
+  .ant-select-tree-node-content-wrapper:hover {
+    background: rgba(91, 173, 255, 0.2) !important;
+    border: 2px solid #2372dc;
+    border-radius: 8px;
+    box-shadow: inset 0 0 8px 0 rgba(91, 173, 255, 0.8);
+  }
+
+  .ant-select-tree .ant-select-tree-node-content-wrapper.ant-select-tree-node-selected,
+  .ant-select-tree-treenode-selected > .ant-select-tree-node-content-wrapper {
+    background: rgba(91, 173, 255, 0.3) !important;
+    border: 2px solid #2372dc;
+    border-radius: 8px;
+    box-shadow: inset 0 0 8px 0 rgba(91, 173, 255, 0.8);
+  }
+
+  .ant-select-tree .ant-select-tree-node-content-wrapper.ant-select-tree-node-selected:hover {
+    background: rgba(91, 173, 255, 0.3) !important;
+  }
+
+  .ant-select-tree-switcher {
+    color: #fff !important;
+  }
+
+  .ant-select-tree-indent {
+    align-self: stretch;
+  }
+
+  .ant-select-tree-treenode-disabled,
+  .ant-select-tree-node-content-wrapper[aria-disabled='true'] {
+    color: #fff !important;
+    opacity: 0.7 !important;
+    cursor: not-allowed;
+
+    .ant-select-tree-title {
+      color: #fff !important;
+    }
+  }
+
+  .ant-select-tree-treenode-disabled > .ant-select-tree-node-content-wrapper:hover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
+
+.ant-select-dropdown {
+  box-shadow: none;
+}

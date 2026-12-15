@@ -1,0 +1,35 @@
+.co-factor-ball {
+  display: flex;
+  align-items: center;
+
+  &-left {
+    margin-right: 15px;
+
+    text-align: center;
+    background-image: url('../assets/leftIconBg.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 68px;
+    height: 68px;
+    line-height: 68px;
+
+
+    &-icon {}
+  }
+
+  &.red {
+    filter: hue-rotate(145deg);
+  }
+
+  &.green {
+    filter: hue-rotate(300deg);
+  }
+
+  &.yellow {
+    filter: hue-rotate(210deg) saturate(150%)
+  }
+
+  &.orange {
+    filter: hue-rotate(180deg);
+  }
+}

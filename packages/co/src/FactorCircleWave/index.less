@@ -1,0 +1,213 @@
+@import '../styles/fonts.less';
+
+.co-factor-circle-wave {
+  display: inline-flex;
+  align-items: flex-start;
+
+  &-left {
+    position: relative;
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+  }
+
+  &-wave {
+    width: 100%;
+    height: 100%;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-icon-wrap {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+
+  &-icon {
+    display: block;
+    line-height: 0;
+  }
+
+  &-icon.ui-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+  }
+
+  &-icon .ui-icon-img {
+    display: block;
+    object-fit: contain;
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 8px;
+    min-width: 0;
+  }
+
+  &-label-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+  }
+
+  &-label-wrap-with-bg {
+    box-sizing: border-box;
+  }
+
+  &-label-bg {
+    position: absolute;
+    inset: 0;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+    }
+  }
+
+  &-label.ui-text {
+    position: relative;
+    z-index: 1;
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    color: #fff;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+
+  &-label-wrap-with-bg &-label.ui-text {
+    padding: 0 12px 0 20px;
+  }
+
+  &-value {
+    display: flex;
+    align-items: flex-end;
+    white-space: nowrap;
+  }
+
+  &-value-num {
+    display: inline-flex;
+    align-items: flex-end;
+    line-height: 1;
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: 1;
+      vertical-align: bottom;
+      color: transparent;
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  &-unit.ui-text {
+    display: inline;
+    align-self: flex-end;
+    line-height: 1;
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-green {
+    .co-factor-circle-wave-content {
+      gap: 12px;
+    }
+
+    .co-factor-circle-wave-value {
+      gap: 8px;
+    }
+
+    .co-factor-circle-wave-value-num {
+      font-size: 24px;
+      line-height: 1;
+      background: linear-gradient(-0.345deg, #0de66e 0.67%, #ffffff 82.08%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .co-factor-circle-wave-unit.ui-text {
+      background-image: linear-gradient(-0.318deg, #0de66e 0.67%, #ffffff 82.08%);
+    }
+  }
+
+  &-cyan {
+    .co-factor-circle-wave-content {
+      gap: 12px;
+    }
+
+    .co-factor-circle-wave-value {
+      gap: 8px;
+    }
+
+    .co-factor-circle-wave-value-num {
+      font-size: 24px;
+      line-height: 1;
+      background: linear-gradient(-0.187deg, #0dfdf1 0.67%, #ffffff 82.08%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .co-factor-circle-wave-unit.ui-text {
+      background-image: linear-gradient(-0.708deg, #0dfdf1 0.67%, #ffffff 82.08%);
+    }
+  }
+
+  &-blue {
+    .co-factor-circle-wave-content {
+      gap: 5px;
+    }
+
+    .co-factor-circle-wave-value {
+      gap: 4px;
+    }
+
+    .co-factor-circle-wave-value-num {
+      font-size: 24px;
+      line-height: 24px;
+      background: linear-gradient(3.01deg, #099ffa 1.46%, #ffffff 79.45%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .co-factor-circle-wave-unit.ui-text {
+      background-image: linear-gradient(1.22deg, #099ffa 1.46%, #ffffff 79.45%);
+    }
+  }
+}

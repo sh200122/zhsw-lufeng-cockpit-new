@@ -1,0 +1,381 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-user-water-feature {
+  width: 456px;
+  color: #fff;
+
+  &-card.co-marketing-container {
+    width: 100%;
+    height: 305px;
+    overflow: hidden;
+    background: rgba(0, 155, 233, 0.1);
+  }
+
+  &-card {
+    .co-marketing-container-header {
+      position: relative;
+      z-index: 1;
+      gap: 8px;
+      min-height: 48px;
+    }
+  }
+
+  &-card-body.co-marketing-container-body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0 !important;
+    background: linear-gradient(180deg, rgba(4, 60, 104, 0.96) 0%, rgba(6, 48, 82, 0.98) 100%);
+    box-sizing: border-box;
+
+    &::before {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(36, 154, 248, 0.14) 0%, rgba(36, 154, 248, 0) 28%),
+        linear-gradient(135deg, rgba(40, 196, 255, 0.08) 0%, rgba(40, 196, 255, 0) 42%);
+      pointer-events: none;
+      content: '';
+    }
+  }
+
+  &-header-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &-empty-wrap {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+    padding: 24px 16px 20px;
+  }
+
+  &-empty.co-my-empty {
+    .co-my-empty-imgIcon {
+      width: 160px;
+      height: auto;
+    }
+
+    .co-my-empty-text {
+      color: rgba(255, 255, 255, 0.72);
+    }
+  }
+
+  &-title {
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 16px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(19, 166, 245, 0.22);
+  }
+
+  &-range.ui-date-range-picker {
+    .ui-date-range-picker-field.ant-picker.ant-picker-range {
+      gap: 4px;
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 8px;
+      background: #0b588e !important;
+      box-shadow: none !important;
+    }
+
+    .ui-date-range-picker-field.ant-picker.ant-picker-range.ant-picker-focused {
+      box-shadow: 0 0 0 1px rgba(79, 212, 255, 0.45) !important;
+    }
+
+    .ant-picker-input {
+      display: flex;
+      flex: 1 1 0;
+      min-width: 0;
+
+      > input {
+        width: 100%;
+        min-width: 0;
+        font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        font-size: 14px;
+        line-height: 14px;
+        color: #fff;
+      }
+    }
+
+    .ant-picker-input > input {
+      text-align: left;
+    }
+
+    .ant-picker-range-separator {
+      flex: 0 0 10px;
+    }
+
+    .ant-picker-suffix,
+    .ui-date-range-picker-calendar-icon {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+      margin: 0 !important;
+      overflow: hidden !important;
+    }
+
+    .ant-picker-active-bar {
+      display: none;
+    }
+  }
+
+  &-tabs.ui-alarm-status-tabs {
+    gap: 4px;
+    padding: 2px;
+    border: 1px solid rgba(0, 166, 255, 0.72);
+    border-radius: 20px;
+    background: rgba(0, 43, 74, 0.86);
+    box-shadow: inset 0 0 12px rgba(19, 166, 245, 0.12);
+
+    .ui-alarm-status-tabs-item {
+      min-width: 52px;
+      height: 28px;
+      padding: 4px 14px;
+      border: none;
+      background: transparent;
+      box-shadow: none;
+    }
+
+    .ui-alarm-status-tabs-text {
+      font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    .ui-alarm-status-tabs-item-active {
+      background: rgba(0, 43, 74, 0.92);
+      box-shadow: inset 0 0 13.5px #13a6f5;
+    }
+  }
+
+  &-summary-panel {
+    position: relative;
+    z-index: 1;
+    width: 448px;
+    min-height: 64px;
+    margin: 4px 4px 0;
+    padding: 12px 16px;
+    border: 1px solid rgba(42, 164, 255, 0.12);
+    border-radius: 12px;
+    background: rgba(7, 78, 126, 0.34);
+    box-shadow:
+      inset 0 1px 0 rgba(120, 212, 255, 0.08),
+      inset 0 -12px 24px rgba(4, 35, 59, 0.12);
+  }
+
+  &-summary-row {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    column-gap: 0;
+    row-gap: 12px;
+
+    & + & {
+      margin-top: 12px;
+    }
+  }
+
+  &-summary-cell {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    white-space: nowrap;
+    min-height: 14px;
+  }
+
+  &-summary-label,
+  &-summary-colon {
+    flex-shrink: 0;
+    color: #2facff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+  }
+
+  &-summary-value {
+    min-width: 0;
+    color: #fff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  &-status-dot {
+    flex-shrink: 0;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(45, 237, 148, 0.48);
+  }
+
+  &-chart-wrap {
+    flex: 0 0 auto;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 424px;
+    height: 173px;
+    margin: 4px 16px 12px;
+    padding: 0;
+  }
+
+  &-all-day-chart {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  &-chart-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    align-self: stretch;
+    width: 100%;
+    min-height: 20px;
+  }
+
+  &-chart-unit {
+    color: #fff;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+
+  &-chart-legend {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    align-self: stretch;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    min-width: 0;
+  }
+
+  &-chart-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    min-height: 20px;
+  }
+
+  &-chart-legend-icon {
+    flex: 0 0 auto;
+    width: 8px;
+    height: 2px;
+    border-radius: 80px;
+    box-shadow: none;
+  }
+
+  &-chart-legend-icon-line {
+    width: 8px;
+    height: 2px;
+    margin-top: 0;
+    border-radius: 80px;
+    box-shadow: none;
+  }
+
+  &-chart-legend-text {
+    color: rgba(255, 255, 255, 0.72);
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    white-space: nowrap;
+  }
+
+  &-bar-chart.co-bar-chart {
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+
+    .echarts-for-react {
+      height: 145px !important;
+    }
+  }
+
+  &-chart.co-more-bar-chart {
+    width: 100%;
+    height: 100%;
+    min-height: 173px;
+
+    .co-more-bar-chart-header {
+      align-items: flex-start;
+      gap: 8px;
+      min-height: 20px;
+    }
+
+    .co-more-bar-chart-y-axis-name {
+      color: #fff;
+      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    .co-more-bar-chart-legend {
+      flex: 1 1 auto;
+      justify-content: flex-end;
+      min-width: 0;
+      gap: 16px;
+      padding-right: 0;
+    }
+
+    .co-more-bar-chart-legend-item {
+      flex-shrink: 0;
+      gap: 4px;
+      padding: 0;
+    }
+
+    .co-more-bar-chart-legend-icon {
+      width: 8px;
+      height: 2px;
+      border-radius: 80px;
+
+      &::before {
+        top: 0;
+        width: 8px;
+        height: 2px;
+        border-radius: 80px;
+      }
+    }
+
+    .co-more-bar-chart-legend-text {
+      color: rgba(255, 255, 255, 0.7);
+      font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    .echarts-for-react,
+    .co-more-bar-chart-chart {
+      height: 145px !important;
+    }
+  }
+}

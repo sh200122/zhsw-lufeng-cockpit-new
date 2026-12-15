@@ -1,0 +1,27 @@
+<svg width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M19 0.5C29.2171 0.5 37.5 8.78274 37.5 19C37.5 29.2172 29.2171 37.5 19 37.5C8.78262 37.4999 0.5 29.2172 0.5 19C0.500016 8.7828 8.78263 0.500093 19 0.5Z" stroke="url(#paint0_linear_blue)"/>
+  <g filter="url(#filter0_i_blue)">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M19.0001 4C27.2842 4 34 10.7157 34 19C34 27.2842 27.2842 34 19.0001 34C10.7159 34 4 27.2842 4 19C4 10.7157 10.7159 4 19.0001 4Z" fill="#fff" fill-opacity="0.1"/>
+  </g>
+  <path d="M19 4.5C27.008 4.5 33.5 10.9919 33.5 19C33.5 27.008 27.0079 33.5 19 33.5C10.992 33.5 4.50002 27.008 4.5 19C4.5 10.9919 10.992 4.50003 19 4.5Z" stroke="url(#paint1_linear_blue)"/>
+  <defs>
+    <filter id="filter0_i_blue" x="4" y="4" width="30" height="30" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset/>
+      <feGaussianBlur stdDeviation="4"/>
+      <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.461895 0 0 0 0 0.74902 0 0 0 0.8 0"/>
+      <feBlend mode="normal" in2="shape" result="effect1_innerShadow"/>
+    </filter>
+    <linearGradient id="paint0_linear_blue" x1="19" y1="38" x2="19" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.182692" stop-color="#26AAFA" stop-opacity="0"/>
+      <stop offset="0.995117" stop-color="#26AAFA"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_blue" x1="19" y1="34" x2="19" y2="4" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49B8FB"/>
+      <stop offset="0.99707" stop-color="#8BD3FF"/>
+    </linearGradient>
+  </defs>
+</svg>

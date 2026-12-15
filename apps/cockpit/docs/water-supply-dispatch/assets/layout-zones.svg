@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 720" width="1920" height="720">
+  <rect width="1920" height="720" fill="#0a1628"/>
+  <rect x="0" y="0" width="1920" height="90" fill="#119ffb" fill-opacity="0.15" stroke="#119ffb" stroke-width="2"/>
+  <text x="960" y="50" fill="#fff" font-size="24" text-anchor="middle" font-family="sans-serif">A · v Header@vtx/co Header + @vtx/ui Menu	</text>
+  <rect x="36" y="80" width="458" height="333" fill="#00d4ff" fill-opacity="0.12" stroke="#00d4ff" stroke-width="2"/>
+  <text x="265" y="110" fill="#00d4ff" font-size="18" text-anchor="middle" font-family="sans-serif">B · æ§b SupplyOverviewPanelSE °ú	</text>
+  <rect x="1484" y="80" width="400" height="507" fill="#ff6b35" fill-opacity="0.12" stroke="#ff6b35" stroke-width="2"/>
+  <text x="1684" y="110" fill="#ff9f6b" font-size="18" text-anchor="middle" font-family="sans-serif">C · ó§b AlarmRecordPanelSE °ú	</text>
+  <rect x="515" y="92" width="890" height="614" fill="#44d77a" fill-opacity="0.08" stroke="#44d77a" stroke-width="2"/>
+  <text x="960" y="120" fill="#7dffb0" font-size="18" text-anchor="middle" font-family="sans-serif">D · -.0þ: MapSceneApp ub + 0þ SDK	</text>
+  <rect x="718" y="90" width="485" height="42" fill="#119ffb" fill-opacity="0.2" stroke="#119ffb" stroke-dasharray="6 4"/>
+  <text x="960" y="115" fill="#8ecbff" font-size="14" text-anchor="middle" font-family="sans-serif">D1 · P Tab;È/§/“M	@vtx/ui Tabs  CO CloueTitle Ä</text>
+  <rect x="36" y="476" width="189" height="228" fill="#a78bfa" fill-opacity="0.15" stroke="#a78bfa" stroke-width="2"/>
+  <text x="130" y="500" fill="#c4b5fd" font-size="14" text-anchor="middle" font-family="sans-serif">E · þB	é LayerToggleCO °ú	</text>
+  <rect x="510" y="80" width="44" height="144" fill="#fbbf24" fill-opacity="0.15" stroke="#fbbf24" stroke-width="2"/>
+  <text x="532" y="170" fill="#fde68a" font-size="12" text-anchor="middle" font-family="sans-serif" transform="rotate(-90 532 170)">F · 0þåw</text>
+  <rect x="610" y="650" width="701" height="42" fill="#f97316" fill-opacity="0.2" stroke="#f97316" stroke-width="2"/>
+  <text x="960" y="675" fill="#fdba74" font-size="16" text-anchor="middle" font-family="sans-serif">G · •ü*cockpit layout · @vtx/ui BottomNavButton	</text>
+  <rect x="0" y="60" width="20" height="600" fill="#64748b" fill-opacity="0.3"/>
+  <rect x="1900" y="60" width="20" height="600" fill="#64748b" fill-opacity="0.3"/>
+  <text x="10" y="360" fill="#94a3b8" font-size="11" text-anchor="middle" font-family="sans-serif" transform="rotate(-90 10 360)">@vtx/co Wrap</text>
+</svg>

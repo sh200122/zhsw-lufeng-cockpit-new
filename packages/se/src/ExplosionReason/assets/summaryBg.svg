@@ -1,0 +1,21 @@
+<svg width="207" height="36" viewBox="0 0 207 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="206" height="35" fill="url(#paint0_linear_1073_23035)" stroke="url(#paint1_linear_1073_23035)"/>
+<rect x="17" width="136" height="1" fill="url(#paint2_linear_1073_23035)"/>
+<defs>
+<linearGradient id="paint0_linear_1073_23035" x1="207" y1="18" x2="0" y2="18" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EE4949" stop-opacity="0"/>
+<stop offset="0.8" stop-color="#EE4949" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#EE4949" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1073_23035" x1="0" y1="18" x2="207" y2="18" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EE4949" stop-opacity="0"/>
+<stop offset="0.2" stop-color="#EE4949"/>
+<stop offset="1" stop-color="#EE4949" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1073_23035" x1="17" y1="0.5" x2="153" y2="0.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="0.5" stop-color="white" stop-opacity="0.8"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,85 @@
+.co-leakage-bar-line-chart {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 169px;
+  padding: 0 16px;
+  border-radius: 8px;
+
+  &-header {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 24px;
+    overflow: hidden;
+  }
+
+  &-y-axis-name {
+    flex-shrink: 0;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: normal;
+    white-space: nowrap;
+  }
+
+  &-legend {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+    align-items: center;
+    margin-left: auto;
+    padding-right: 8px;
+  }
+
+  &-legend-item {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    padding: 4px;
+  }
+
+  &-legend-icon {
+    flex-shrink: 0;
+
+    &-bar {
+      width: 12px;
+      height: 8px;
+      border-radius: 4px;
+      background-color: currentColor;
+    }
+
+    &-line {
+      position: relative;
+      width: 18px;
+      height: 12px;
+
+      &::before {
+        content: '';
+        position: absolute;
+        top: 5px;
+        left: 1px;
+        width: 16px;
+        height: 2px;
+        background-color: currentColor;
+      }
+    }
+  }
+
+  &-legend-text {
+    color: #fff;
+    font-size: 14px;
+    line-height: normal;
+    white-space: nowrap;
+  }
+
+  &-chart {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+  }
+}

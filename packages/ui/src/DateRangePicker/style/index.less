@@ -1,0 +1,348 @@
+.ui-date-range-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  box-sizing: border-box;
+
+  &-label {
+    flex-shrink: 0;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 14px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-field.ant-picker.ant-picker-range {
+    display: flex;
+    align-items: center;
+    // gap: 8px;
+    box-sizing: border-box;
+    width: 280px;
+    max-width: 100%;
+    height: 32px;
+    padding: 0 12px;
+    border: none !important;
+    border-radius: 8px;
+    background: #0b588e !important;
+    box-shadow: none !important;
+    overflow: hidden;
+
+    &.ant-picker-focused {
+      box-shadow: 0 0 0 1px rgba(79, 212, 255, 0.45) !important;
+
+      .ui-date-range-picker-arrow-icon {
+        transform: rotate(-90deg);
+      }
+    }
+
+    .ant-picker-input {
+      flex: 1 1 0 !important;
+      width: 0 !important;
+      min-width: 0;
+      height: 14px;
+      overflow: hidden;
+
+      > input {
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        font-size: 14px;
+        line-height: 14px;
+        color: #fff;
+        text-align: left;
+        caret-color: #fff;
+
+        &::placeholder {
+          color: rgba(255, 255, 255, 0.5);
+        }
+      }
+    }
+
+    .ant-picker-range-separator {
+      display: inline-flex;
+      flex: 0 0 auto;
+      align-items: center;
+      justify-content: center;
+      height: 14px;
+      padding: 0;
+      line-height: 14px;
+
+      .ant-picker-separator {
+        width: 10px;
+        height: auto;
+        font-size: inherit;
+        vertical-align: baseline;
+      }
+    }
+
+    .ant-picker-suffix {
+      display: flex;
+      flex: 0 0 22px;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      margin-inline-start: 0;
+      line-height: 0;
+
+      .ui-date-range-picker-arrow-icon {
+        width: 20px;
+        height: 20px;
+        filter: drop-shadow(0 0 0.5px #fff) drop-shadow(0 0 0.5px #fff);
+      }
+    }
+
+    .ant-picker-clear,
+    .ant-picker-active-bar {
+      display: none;
+    }
+  }
+
+  &-range-separator {
+    font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    line-height: 14px;
+    color: #fff;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  &-arrow-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    pointer-events: none;
+    transform: rotate(90deg);
+    transition: transform 0.2s ease;
+    filter: drop-shadow(0 0 0.5px #fff) drop-shadow(0 0 0.5px #fff);
+  }
+
+  &-month:not(&-plain) {
+    .ui-date-range-picker-field.ant-picker.ant-picker-range {
+      width: 197px;
+    }
+  }
+
+  &-year:not(&-plain) {
+    .ui-date-range-picker-field.ant-picker.ant-picker-range {
+      width: 160px;
+    }
+  }
+
+  &-plain {
+    .ui-date-range-picker-field.ant-picker.ant-picker-range {
+      justify-content: flex-end;
+      // gap: 8px;
+      width: auto;
+      height: auto;
+      padding: 0;
+      border-radius: 0;
+      background: transparent !important;
+      box-shadow: none !important;
+
+      &.ant-picker-focused {
+        box-shadow: none !important;
+      }
+
+      .ant-picker-input {
+        flex: 0 1 auto !important;
+        width: auto !important;
+        min-width: 0;
+        height: 20px;
+
+        > input {
+          width: auto;
+          min-width: 0;
+          font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+          font-size: 18px;
+          line-height: 20px;
+          letter-spacing: 0.8438px;
+          text-align: right;
+        }
+      }
+
+      .ant-picker-range-separator {
+        flex: 0 0 auto;
+        height: 20px;
+      }
+
+      .ui-date-range-picker-range-separator {
+        font-family: 'D-DIN Exp', DINPro, Barlow, sans-serif;
+        font-size: 18px;
+        line-height: 20px;
+        letter-spacing: 0.8438px;
+      }
+
+      .ant-picker-suffix {
+        flex: 0 0 22px;
+        width: 22px;
+        height: 22px;
+        margin-inline-start: 0;
+      }
+    }
+  }
+}
+
+.ui-date-range-picker-popup.ant-picker-dropdown {
+  .ant-picker-range-arrow {
+    &::before,
+    &::after {
+      width: 10px;
+      height: 10px;
+    }
+
+    &::before {
+      background: #031528;
+    }
+
+    &::after {
+      border-color: #2372dc;
+    }
+  }
+
+  .ant-picker-panel-container {
+    border: 1px solid #2372dc;
+    border-radius: 4px;
+    background: #031528;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+
+  .ant-picker-panels {
+    .ant-picker-panel + .ant-picker-panel {
+      border-left: 1px solid rgba(35, 114, 220, 0.35);
+    }
+  }
+
+  .ant-picker-panel {
+    border: none;
+    background: transparent;
+  }
+
+  .ant-picker-header {
+    border-bottom: 1px solid rgba(35, 114, 220, 0.35);
+  }
+
+  .ant-picker-header,
+  .ant-picker-footer {
+    border-color: rgba(35, 114, 220, 0.35);
+  }
+
+  .ant-picker-header-view button,
+  .ant-picker-year-btn,
+  .ant-picker-month-btn,
+  .ant-picker-decade-btn {
+    color: #fff !important;
+    font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .ant-picker-header button {
+    color: rgba(255, 255, 255, 0.85);
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  .ant-picker-content th,
+  .ant-picker-weekday {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-family: 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .ant-picker-cell {
+    color: rgba(255, 255, 255, 0.25);
+
+    &::before {
+      height: 28px;
+    }
+  }
+
+  .ant-picker-cell-in-view {
+    color: #fff;
+  }
+
+  .ant-picker-cell-in-view .ant-picker-cell-inner {
+    min-width: 28px;
+    height: 28px;
+    line-height: 28px;
+    color: #fff !important;
+    border-radius: 4px;
+  }
+
+  .ant-picker-cell:not(.ant-picker-cell-in-view) .ant-picker-cell-inner {
+    color: rgba(255, 255, 255, 0.25) !important;
+  }
+
+  .ant-picker-cell-in-range:not(.ant-picker-cell-disabled)::before {
+    background: rgba(0, 114, 255, 0.28) !important;
+  }
+
+  .ant-picker-cell-range-start:not(.ant-picker-cell-disabled)::before,
+  .ant-picker-cell-range-end:not(.ant-picker-cell-disabled)::before {
+    background: rgba(0, 114, 255, 0.28) !important;
+  }
+
+  .ant-picker-cell-range-start .ant-picker-cell-inner,
+  .ant-picker-cell-range-end .ant-picker-cell-inner {
+    background: #0072ff !important;
+    color: #fff !important;
+  }
+
+  .ant-picker-cell-range-start .ant-picker-cell-inner {
+    border-radius: 4px 0 0 4px;
+  }
+
+  .ant-picker-cell-range-end .ant-picker-cell-inner {
+    border-radius: 0 4px 4px 0;
+  }
+
+  .ant-picker-cell-range-start.ant-picker-cell-range-end .ant-picker-cell-inner {
+    border-radius: 4px;
+  }
+
+  .ant-picker-cell-in-view.ant-picker-cell-today:not(.ant-picker-cell-range-start):not(.ant-picker-cell-range-end)
+    .ant-picker-cell-inner {
+    background: transparent !important;
+    color: #fff !important;
+
+    &::before {
+      border: 1px solid #4fd4ff !important;
+      border-radius: 4px;
+    }
+  }
+
+  .ant-picker-cell-in-view.ant-picker-cell-today.ant-picker-cell-range-start .ant-picker-cell-inner,
+  .ant-picker-cell-in-view.ant-picker-cell-today.ant-picker-cell-range-end .ant-picker-cell-inner {
+    &::before {
+      border: none !important;
+    }
+  }
+
+  .ant-picker-cell:not(.ant-picker-cell-selected):not(.ant-picker-cell-range-start):not(.ant-picker-cell-range-end):not(
+      .ant-picker-cell-disabled
+    ):hover
+    .ant-picker-cell-inner {
+    background: rgba(0, 114, 255, 0.18) !important;
+  }
+
+  .ant-picker-cell-disabled .ant-picker-cell-inner {
+    color: rgba(255, 255, 255, 0.25) !important;
+    background: transparent !important;
+    cursor: not-allowed;
+  }
+
+  .ant-picker-cell-disabled::before {
+    background: transparent !important;
+  }
+}

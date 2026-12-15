@@ -1,0 +1,80 @@
+@import '@vtx/co/styles/fonts.less';
+
+.se-user-water-relief-report-modal {
+  &-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10002;
+    pointer-events: none;
+  }
+
+  &-mask {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 10, 24, 0.65);
+    pointer-events: auto;
+  }
+
+  &-panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    max-width: calc(100% - 48px);
+    max-height: calc(100% - 48px);
+    padding: 18px 18px 20px;
+    background: linear-gradient(180deg, rgba(8, 32, 61, 0.98) 0%, rgba(4, 20, 40, 0.98) 100%);
+    border: 1px solid rgba(60, 150, 255, 0.45);
+    box-shadow:
+      inset 0 0 18px rgba(59, 158, 255, 0.24),
+      0 16px 48px rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    pointer-events: auto;
+  }
+
+  &-header {
+    display: grid;
+    grid-template-columns: 14px 1fr 14px;
+    flex-shrink: 0;
+    align-items: center;
+  }
+
+  &-title {
+    grid-column: 2;
+    min-width: 0;
+    text-align: center;
+    color: #fff;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+  }
+
+  &-close {
+    grid-column: 3;
+    justify-self: end;
+    flex-shrink: 0;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    cursor: pointer;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  &-body {
+    margin-top: 16px;
+    min-height: 0;
+    flex: 1;
+  }
+
+  &-table.ui-table.ant-table-wrapper {
+    .ant-table-thead > tr > th,
+    .ant-table-tbody > tr > td {
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,51 @@
+.se-alarm-record-panel {
+  width: 400px;
+
+  .co-container-header {
+    height: 36px;
+  }
+
+  .co-container-body {
+    width: 100%;
+    padding-top: 12px;
+  }
+
+  &-tabs {
+    width: 222px;
+    margin-left: 89px;
+  }
+
+  &-body {
+    width: 100%;
+  }
+
+  &-list {
+    position: relative;
+    width: 390px;
+    height: 535px;
+    margin-top: 16px;
+
+    &-scrollable {
+      max-height: calc(7 * 70px + 6 * 16px);
+      overflow-y: auto;
+      scrollbar-width: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  &-list-loop {
+    width: 100%;
+  }
+
+  &-item {
+    margin-bottom: 16px;
+  }
+
+  &-empty {
+    height: 200px;
+    padding-top: 120px;
+  }
+}

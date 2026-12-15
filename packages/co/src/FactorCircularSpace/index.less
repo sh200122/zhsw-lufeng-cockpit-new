@@ -1,0 +1,141 @@
+@import '../styles/fonts.less';
+
+.co-factor-circular-space {
+  display: inline-flex;
+  align-items: flex-start;
+  height: 84px;
+
+  &-decoration {
+    flex-shrink: 0;
+    width: 176px;
+    height: 84px;
+    line-height: 0;
+    pointer-events: none;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 17px;
+    min-width: 0;
+  }
+
+  &-label-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  &-label.ui-text {
+    padding: 0;
+    font-family: 'ShiShangZhongHeiJianTi', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 16px;
+    line-height: 14px;
+    letter-spacing: 0.125px;
+    color: #fff;
+    white-space: nowrap;
+  }
+
+  &-help-tip-wrap {
+    display: inline-flex;
+    flex-shrink: 0;
+    line-height: 0;
+    cursor: pointer;
+  }
+
+  &-help-tip {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    line-height: 0;
+
+    .ui-image-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &-value-row {
+    display: flex;
+    align-items: flex-end;
+    white-space: nowrap;
+  }
+
+  &-value {
+    font-family: Barlow, 'D-DIN Exp', DINPro, sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 24px;
+    text-transform: uppercase;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    .numberFilp {
+      display: inline-block;
+      font-family: inherit;
+      font-weight: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+      background: inherit;
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+  }
+
+  &-unit.ui-text {
+    padding: 0;
+    align-self: flex-end;
+    font-family: 'Alibaba PuHuiTi 3.0', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    line-height: 12px;
+    white-space: nowrap;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+
+  &-green {
+    .co-factor-circular-space-value-row {
+      gap: 6px;
+    }
+
+    .co-factor-circular-space-value {
+      letter-spacing: 0.75px;
+      background-image: linear-gradient(0deg, #0de66e 0.29%, #ffffff 100%);
+    }
+
+    .co-factor-circular-space-unit.ui-text {
+      font-size: 14px;
+      background-image: linear-gradient(-0.495deg, #0de66e 0.67%, #ffffff 82.08%);
+    }
+  }
+
+  &-orange {
+    .co-factor-circular-space-value-row {
+      gap: 8px;
+    }
+
+    .co-factor-circular-space-value {
+      background-image: linear-gradient(0deg, #f6b428 0.49%, #ffffff 100%);
+    }
+
+    .co-factor-circular-space-unit.ui-text {
+      font-size: 12px;
+      background-image: linear-gradient(180deg, #ffffff 0%, #f6b428 100%);
+    }
+  }
+}
